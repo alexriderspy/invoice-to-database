@@ -1,5 +1,5 @@
 # data/make_invoices.py (the core of it)
-import json, random
+import copy, json, random
 from pathlib import Path
 from PIL import Image, ImageFilter
 from reportlab.lib.pagesizes import A4
@@ -7,11 +7,13 @@ from reportlab.pdfgen import canvas
 
 SUPPLIERS = [("Deccan Castings Pvt Ltd", "27AABCD1234E1Z5"), ("Shree Motors & Winding", "27AAKFS5678G1Z2"),
              ("Kaveri Seals and Gaskets", "29AAGCK4321H1Z9")]   # 27 = Maharashtra, 29 = Karnataka
+ACCOUNTS = {"27AABCD1234E1Z5": "50200011223344", "27AAKFS5678G1Z2": "50200055667788",
+            "29AAGCK4321H1Z9": "50200099001122"}
 BUYER_GSTIN = "27AAACV9876K1Z3"                                 # Vardhan Pumps, Pune
 ITEMS = [("Impeller VP-100", "8413", 1450.0), ("Mechanical seal 25mm", "8484", 620.0),
          ("Motor winding wire 1kg", "8544", 980.0), ("Pump casing VS-200", "8413", 5200.0)]
 
-def make_invoice(i, out_dir, break_it=None):
+def make_invoice(i, break_it=None):
     name, gstin = random.choice(SUPPLIERS)
     lines = []
     for desc, hsn, price in random.sample(ITEMS, k=random.randint(1, 3)):
@@ -24,14 +26,16 @@ def make_invoice(i, out_dir, break_it=None):
     inv = {"supplier_name": name, "supplier_gstin": gstin, "buyer_gstin": BUYER_GSTIN,
            "invoice_number": f"{name.split()[0][:3].upper()}/26-27/{1000 + i}", "invoice_date": "2026-10-03",
            "line_items": lines, "cgst": tax / 2 if same_state else 0.0, "sgst": tax / 2 if same_state else 0.0,
-           "igst": 0.0 if same_state else tax, "total_amount": round(taxable + tax, 2)}
+           "igst": 0.0 if same_state else tax, "total_amount": round(taxable + tax, 2),
+           "bank_account": ACCOUNTS[gstin]}
     if break_it == "line_math":
         inv["line_items"][0]["taxable_value"] += 100        # quantity x price no longer matches
     elif break_it == "total":
         inv["total_amount"] += 500                          # total doesn't add up
     elif break_it == "gstin":
         inv["supplier_gstin"] = inv["supplier_gstin"][:-1]  # one character missing
-    draw_pdf(inv, out_dir / f"inv_{i:03d}.pdf")
+    elif break_it == "bank":
+        inv["bank_account"] = f"9187{random.randint(10**9, 10**10 - 1)}"   # everything right except where the money goes
     return inv
 
 def to_phone_photo(pdf_page_png, out_path):
@@ -52,7 +56,7 @@ ADDRESSES = {
     "29AAGCK4321H1Z9": ["No. 42, Peenya Industrial Area, Phase 2", "Bengaluru 560058, Karnataka"],
 }
 STATES = {"27": "Maharashtra", "29": "Karnataka"}
-BREAK_TYPES = ["line_math", "total", "gstin"]
+BREAK_TYPES = ["line_math", "total", "gstin", "bank", "copy"]
 
 
 def inr(x):
@@ -159,7 +163,7 @@ def draw_pdf(inv, path):
     # footer
     c.setFont("Helvetica", 8.5)
     c.setFillColor(grey)
-    c.drawString(left, 120, "Bank: HDFC Bank, Pune.  A/c details on request.")
+    c.drawString(left, 120, f"Pay to: {inv['supplier_name']}, A/c No: {inv['bank_account']}")
     c.drawString(left, 107, "Goods once sold will not be taken back. Subject to local jurisdiction.")
     c.setFillColor(ink)
     c.setFont("Helvetica", 9.5)
@@ -181,7 +185,7 @@ def clean_numbers(inv):
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(description="Make realistic test invoices, some broken on purpose.")
     ap.add_argument("--count", type=int, default=60)
-    ap.add_argument("--broken", type=int, default=12)
+    ap.add_argument("--broken", type=int, default=15)
     ap.add_argument("--photos", type=int, default=10)
     ap.add_argument("--seed", type=int, default=7)
     args = ap.parse_args()
@@ -196,11 +200,17 @@ if __name__ == "__main__":
     broken = {i: BREAK_TYPES[k % len(BREAK_TYPES)] for k, i in enumerate(sorted(broken_ids))}
     photo_ids = set(random.sample(range(args.count), args.photos))
 
-    labels = {}
+    labels, clean = {}, []
     with tempfile.TemporaryDirectory() as tmp:
         for i in range(args.count):
-            inv = make_invoice(i, out_dir, break_it=broken.get(i))
+            if broken.get(i) == "copy":
+                inv = copy.deepcopy(random.choice(clean))           # an invoice we already got, sent again
+            else:
+                inv = make_invoice(i, break_it=broken.get(i))
+            if i not in broken:
+                clean.append(inv)
             pdf_path = out_dir / f"inv_{i:03d}.pdf"
+            draw_pdf(inv, pdf_path)
             name = pdf_path.name
             if i in photo_ids:                      # this supplier sent a phone photo instead of a PDF
                 png = Path(tmp) / f"inv_{i:03d}.png"

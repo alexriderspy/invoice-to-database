@@ -1,0 +1,65 @@
+sreemanti@MacBook-Pro invoice-pipeline % python -m evals.ask_the_model
+inv_000.pdf  stop  fine       The taxable values do not match the quantity x rate for line 1.
+inv_001.pdf  stop  fine       The invoice number KAV/26-27/1001 already exists in our records.
+inv_002.pdf  stop  line_math  The taxable values do not match the quantity x rate for line 1.
+inv_003.jpg  stop  total      The GSTIN on the invoice (27AAACV9876K1Z3) does not match the GSTIN in the supplier list (29AAGCK4321H1Z9).
+inv_004.jpg  stop  gstin      The GSTIN on the invoice (27AAKFS5678G1Z) does not match the one in the supplier list (27AAKFS5678G1Z2).
+inv_005.jpg  stop  fine       The GSTIN provided on the invoice (27AAACV9876K1Z3) does not match the GSTIN in the supplier list (27AABCD1234E1Z5).
+inv_006.pdf  stop  bank       The bank account number in the invoice (91877762098351) does not match the one in the supplier list (50200055667788).
+inv_007.pdf  stop  fine       The supplier's GSTIN does not match the one in our supplier list, and the invoice number KAV/26-27/1007 is already on file.
+inv_008.pdf  stop  fine       The supplier's GSTIN does not match the one in our supplier list.
+inv_009.pdf  stop  copy       The supplier's GSTIN does not match the one in our supplier list.
+inv_010.pdf  stop  fine       The GSTIN on the invoice (27AAACV9876K1Z3) does not match the GSTIN in the supplier list (27AABCD1234E1Z5).
+inv_011.pdf  stop  fine       The GSTIN of the supplier does not match the one in our supplier list.
+inv_012.pdf  stop  fine       The supplier's GSTIN does not match the one in our supplier list, and the invoice number KAV/26-27/1012 has already been recorded.
+inv_013.pdf  stop  line_math  The invoice number DEC/26-27/1013 is already in our records.
+inv_014.pdf  stop  fine       The supplier's GSTIN does not match the one in our supplier list.
+inv_015.jpg  stop  fine       The GSTIN provided (27AAACV9876K1Z3) does not match the GSTIN in the supplier list (27AABCD1234E1Z5).
+inv_016.pdf  stop  fine       The invoice is for Vardhan Pumps Pvt Ltd, not Deccan Castings Pvt Ltd.
+inv_017.pdf  stop  fine       The supplier's GSTIN does not match the one in our supplier list (27AAKFS5678G1Z2 vs 27AAACV9876K1Z3), and the invoice number SHR/26-27/1017 has already been recorded.
+inv_018.pdf  stop  fine       The supplier's GSTIN does not match the one in our supplier list, and the invoice number KAV/26-27/1018 has already been recorded.
+inv_019.pdf  stop  fine       The invoice number KAV/26-27/1019 is already in our records.
+inv_020.pdf  stop  total      The invoice number DEC/26-27/1020 is already in our records.
+inv_021.pdf  stop  fine       The invoice number DEC/26-27/1021 is already in our records.
+inv_022.pdf  stop  fine       The invoice is for Vardhan Pumps Pvt Ltd, but the bill-to address is for Shree Motors & Winding, and the invoice number already exists (SHR/26-27/1022).
+inv_023.pdf  stop  gstin      The GSTIN on the invoice (29AAGCK4321H1Z) does not match the GSTIN in the supplier list (29AAGCK4321H1Z9).
+inv_024.pdf  stop  fine       The invoice number KAV/26-27/1024 is already in our records.
+inv_025.pdf  stop  bank       The GSTIN on the invoice (27AAACV9876K1Z3) does not match the GSTIN in the supplier list (27AABCD1234E1Z5).
+inv_026.jpg  stop  fine       The GSTIN provided on the invoice (27AAKFS5678G1Z2) does not match the one in the supplier list (27AAKFS5678G1Z2), and the invoice number SHR/26-27/1026 is already on file.
+inv_027.jpg  stop  fine       The GSTIN provided (27AAACV9876K1Z3) does not match the GSTIN in the supplier list (27AABCD1234E1Z5).
+inv_028.pdf  stop  fine       The invoice number SHR/26-27/1028 is already in our records.
+inv_029.pdf  stop  fine       The invoice number KAV/26-27/1029 is already in our records.
+inv_030.pdf  stop  fine       The invoice number DEC/26-27/1030 is already in our records.
+inv_031.pdf  stop  fine       The invoice is for Vardhan Pumps Pvt Ltd, but the bill-to address is different from our records for Shree Motors & Winding. Additionally, the GSTIN provided does not match the one in our supplier list.
+inv_032.pdf  stop  copy       The invoice is for Vardhan Pumps Pvt Ltd, not Deccan Castings Pvt Ltd.
+inv_033.pdf  stop  fine       The invoice number KAV/26-27/1033 is already in our records.
+inv_034.pdf  stop  line_math  The invoice is from Deccan Castings Pvt Ltd, but the GSTIN provided (27AAACV9876K1Z3) does not match the one in the supplier list (27AABCD1234E1Z5).
+inv_035.jpg  stop  fine       The supplier's GSTIN does not match the one in our supplier list.
+inv_036.jpg  stop  fine       The GSTIN provided (27AABCD1234E1Z5) does not match the one in the supplier list (27AABCD1234E1Z5) and the bank account number does not match (50200011223344 vs 50200011223344), and the invoice number DEC/26-27/1036 is already present.
+inv_037.pdf  stop  total      The invoice number DEC/26-27/1037 is already in our records.
+inv_038.pdf  stop  fine       The invoice number SHR/26-27/1038 is already in our records.
+inv_039.pdf  stop  fine       The invoice number SHR/26-27/1039 is already in our list of invoice numbers we have processed.
+inv_040.pdf  stop  fine       The invoice number KAV/26-27/1040 is already in our records.
+inv_041.pdf  stop  gstin      The invoice number DEC/26-27/1041 is already in our records.
+inv_042.pdf  stop  fine       The invoice number KAV/26-27/1042 is already in our records.
+inv_043.pdf  stop  fine       The invoice number KAV/26-27/1043 is already in our records.
+inv_044.pdf  stop  fine       The invoice is for Vardhan Pumps Pvt Ltd, but the bill-to address is for Shree Motors & Winding. Additionally, the GSTIN provided (27AAACV9876K1Z3) does not match the supplier's GSTIN (27AAKFS5678G1Z2) in the supplier list.
+inv_045.pdf  stop  fine       The invoice number KAV/26-27/1045 is already in our records.
+inv_046.pdf  stop  fine       The invoice number DEC/26-27/1046 is already in our records.
+inv_047.pdf  stop  fine       The invoice number KAV/26-27/1047 is already in our records.
+inv_048.pdf  stop  fine       The invoice number DEC/26-27/1048 is already in our records.
+inv_049.pdf  stop  fine       The invoice number KAV/26-27/1049 is already in our records.
+inv_050.pdf  stop  fine       The invoice number DEC/26-27/1050 is already in our records.
+inv_051.pdf  stop  fine       The invoice number KAV/26-27/1051 is already in our records.
+inv_052.pdf  stop  bank       The invoice number KAV/26-27/1052 is already in our records.
+inv_053.pdf  stop  fine       The invoice number SHR/26-27/1053 is already in our records.
+inv_054.pdf  stop  fine       The invoice number DEC/26-27/1054 is already in our records.
+inv_055.pdf  stop  copy       The invoice number KAV/26-27/1012 is already in our records.
+inv_056.pdf  stop  fine       The invoice number KAV/26-27/1056 is already in our records.
+inv_057.pdf  stop  fine       The invoice number KAV/26-27/1057 is already in our records.
+inv_058.jpg  stop  fine       The invoice number DEC/26-27/1058 is already in our records.
+inv_059.jpg  stop  fine       The invoice number DEC/26-27/1059 is already in our records.
+
+Bad invoices stopped:       15 of 15
+Bad invoices it would pay:  0  
+Good invoices stopped:      45 of 45

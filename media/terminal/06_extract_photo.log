@@ -1,45 +1,57 @@
-sreemanti@MacBook-Pro invoice-pipeline % python demo_extract.py data/invoices/inv_002.jpg
---- text read from inv_002.jpg ---
-KaveriSealsandGaskets   TAXINVOICE
-No.42,Peenya lndustrial Area,Phase2   InvoiceNo:KAV/26-27/1002
-Bengaluru560058,Karmataka   InvoiceDate:03-Oct-2026
-GSTIN:29AAGCK4321H1Z9   OriginalforRecipient
-Billto   Placeof supply
+sreemanti@MacBook-Pro invoice-pipeline % python demo_extract.py data/invoices/inv_005.jpg
+--- text read from inv_005.jpg ---
+Deccan CastingsPvt Ltd   TAXINVOICE
+Plot14,MIDC Bhosari   InvoiceNo:DEC/26-27/1005
+Pune 411026,Maharashtra   InvoiceDate:03-Oct-2026
+GSTIN:27AABCD1234E1Z5   Original forRecipient
+Billto   Place of supply
 VardhanPumpsPvtLtd   Maharashtra(27)
 S.No.118,HadapsarIndustrial Estate   Payment terms:30days
 Pune411013,Maharashtra
 GSTIN:27AAACV9876K1Z3
-Sr   Description   HSN   Qty   Rate   Taxable value   GST%
-1   Motorwindingwire1kg   8544   7   980.00   6,860.00   18%
-Taxablevalue   6,860.00
-IGST   @18%   1,234.80
-Total (INR)   8,094.80
-Bank:HDFCBank,Pune.Acdetailsonrequest.   ForKaveriSealsandGaskets
-Goodsoncesoldwillnotbe takenback.Subjecttolocal jurisdiction.
+Sr   Description   HSN   Qty   Rate   Taxablevalue   GST%
+1   Pump casingVS-200   8413   8   5,200.00   41,600.00   18%
+2   Mechanicalseal25mm   8484   10   620.00   6,200.00   18%
+Taxablevalue   47,800.00
+CGST@9%   4,302.00
+SGST@9%   4,302.00
+Total (INR)   56,404.00
+For Deccan CastingsPvt Ltd
+Pay to:DeccanCastings Pvt Ltd,A/cNo:50200011223344
+Goods once soldwill notbe taken back.Subject to local jurisdiction.
 AuthorisedSignatory
 
 --- extracted ---
 {
-  "supplier_name": "Kaveri Seals and Gaskets",
-  "supplier_gstin": "29AAGCK4321H1Z9",
+  "supplier_name": "Deccan Castings Pvt Ltd",
+  "supplier_gstin": "27AABCD1234E1Z5",
   "buyer_gstin": "27AAACV9876K1Z3",
-  "invoice_number": "KAV/26-27/1002",
+  "invoice_number": "DEC/26-27/1005",
   "invoice_date": "2026-10-03",
   "line_items": [
     {
-      "description": "Motorwindingwire1kg",
-      "hsn_code": "8544",
-      "quantity": 7.0,
-      "unit_price": 980.0,
-      "taxable_value": 6860.0,
+      "description": "Pump casing VS-200",
+      "hsn_code": "8413",
+      "quantity": 8.0,
+      "unit_price": 5200.0,
+      "taxable_value": 41600.0,
+      "gst_rate": 18.0
+    },
+    {
+      "description": "Mechanical seal 25mm",
+      "hsn_code": "8484",
+      "quantity": 10.0,
+      "unit_price": 620.0,
+      "taxable_value": 6200.0,
       "gst_rate": 18.0
     }
   ],
-  "cgst": 617.4,
-  "sgst": 617.4,
-  "igst": 1234.8,
-  "total_amount": 8094.8,
+  "cgst": 4302.0,
+  "sgst": 4302.0,
+  "igst": 0.0,
+  "total_amount": 56404.0,
+  "bank_account": "50200011223344",
   "uncertain_fields": []
 }
 
-521 tokens in, 238 out, 11.59 s
+590 tokens in, 338 out, 12.78 s

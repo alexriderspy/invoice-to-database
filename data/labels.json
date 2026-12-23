@@ -1,32 +1,25 @@
 {
   "inv_000.pdf": {
-    "supplier_name": "Kaveri Seals and Gaskets",
-    "supplier_gstin": "29AAGCK4321H1Z9",
+    "supplier_name": "Deccan Castings Pvt Ltd",
+    "supplier_gstin": "27AABCD1234E1Z5",
     "buyer_gstin": "27AAACV9876K1Z3",
-    "invoice_number": "KAV/26-27/1000",
+    "invoice_number": "DEC/26-27/1000",
     "invoice_date": "2026-10-03",
     "line_items": [
       {
         "description": "Impeller VP-100",
         "hsn_code": "8413",
-        "quantity": 2.0,
+        "quantity": 10.0,
         "unit_price": 1450.0,
-        "taxable_value": 2900.0,
-        "gst_rate": 18.0
-      },
-      {
-        "description": "Motor winding wire 1kg",
-        "hsn_code": "8544",
-        "quantity": 4.0,
-        "unit_price": 980.0,
-        "taxable_value": 3920.0,
+        "taxable_value": 14500.0,
         "gst_rate": 18.0
       }
     ],
-    "cgst": 0.0,
-    "sgst": 0.0,
-    "igst": 1227.6,
-    "total_amount": 8047.6,
+    "cgst": 1305.0,
+    "sgst": 1305.0,
+    "igst": 0.0,
+    "total_amount": 17110.0,
+    "bank_account": "50200011223344",
     "broken": null
   },
   "inv_001.pdf": {
@@ -45,71 +38,65 @@
         "gst_rate": 18.0
       },
       {
-        "description": "Motor winding wire 1kg",
-        "hsn_code": "8544",
-        "quantity": 4.0,
-        "unit_price": 980.0,
-        "taxable_value": 3920.0,
-        "gst_rate": 18.0
-      },
-      {
-        "description": "Mechanical seal 25mm",
-        "hsn_code": "8484",
-        "quantity": 1.0,
-        "unit_price": 620.0,
-        "taxable_value": 620.0,
+        "description": "Pump casing VS-200",
+        "hsn_code": "8413",
+        "quantity": 9.0,
+        "unit_price": 5200.0,
+        "taxable_value": 46800.0,
         "gst_rate": 18.0
       }
     ],
     "cgst": 0.0,
     "sgst": 0.0,
-    "igst": 1078.2,
-    "total_amount": 7068.2,
+    "igst": 8685.0,
+    "total_amount": 56935.0,
+    "bank_account": "50200099001122",
     "broken": null
   },
-  "inv_002.jpg": {
-    "supplier_name": "Kaveri Seals and Gaskets",
-    "supplier_gstin": "29AAGCK4321H1Z9",
-    "buyer_gstin": "27AAACV9876K1Z3",
-    "invoice_number": "KAV/26-27/1002",
-    "invoice_date": "2026-10-03",
-    "line_items": [
-      {
-        "description": "Motor winding wire 1kg",
-        "hsn_code": "8544",
-        "quantity": 7.0,
-        "unit_price": 980.0,
-        "taxable_value": 6860.0,
-        "gst_rate": 18.0
-      }
-    ],
-    "cgst": 0.0,
-    "sgst": 0.0,
-    "igst": 1234.8,
-    "total_amount": 8094.8,
-    "broken": null
-  },
-  "inv_003.pdf": {
+  "inv_002.pdf": {
     "supplier_name": "Deccan Castings Pvt Ltd",
     "supplier_gstin": "27AABCD1234E1Z5",
     "buyer_gstin": "27AAACV9876K1Z3",
-    "invoice_number": "DEC/26-27/1003",
+    "invoice_number": "DEC/26-27/1002",
     "invoice_date": "2026-10-03",
     "line_items": [
       {
-        "description": "Motor winding wire 1kg",
-        "hsn_code": "8544",
-        "quantity": 2.0,
-        "unit_price": 980.0,
-        "taxable_value": 2060.0,
+        "description": "Pump casing VS-200",
+        "hsn_code": "8413",
+        "quantity": 9.0,
+        "unit_price": 5200.0,
+        "taxable_value": 46900.0,
         "gst_rate": 18.0
       },
       {
-        "description": "Pump casing VS-200",
+        "description": "Impeller VP-100",
         "hsn_code": "8413",
+        "quantity": 2.0,
+        "unit_price": 1450.0,
+        "taxable_value": 2900.0,
+        "gst_rate": 18.0
+      }
+    ],
+    "cgst": 4473.0,
+    "sgst": 4473.0,
+    "igst": 0.0,
+    "total_amount": 58646.0,
+    "bank_account": "50200011223344",
+    "broken": "line_math"
+  },
+  "inv_003.jpg": {
+    "supplier_name": "Kaveri Seals and Gaskets",
+    "supplier_gstin": "29AAGCK4321H1Z9",
+    "buyer_gstin": "27AAACV9876K1Z3",
+    "invoice_number": "KAV/26-27/1003",
+    "invoice_date": "2026-10-03",
+    "line_items": [
+      {
+        "description": "Mechanical seal 25mm",
+        "hsn_code": "8484",
         "quantity": 10.0,
-        "unit_price": 5200.0,
-        "taxable_value": 52000.0,
+        "unit_price": 620.0,
+        "taxable_value": 6200.0,
         "gst_rate": 18.0
       },
       {
@@ -121,33 +108,35 @@
         "gst_rate": 18.0
       }
     ],
-    "cgst": 6161.4,
-    "sgst": 6161.4,
-    "igst": 0.0,
-    "total_amount": 80782.8,
-    "broken": "line_math"
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 3726.0,
+    "total_amount": 24926.0,
+    "bank_account": "50200099001122",
+    "broken": "total"
   },
   "inv_004.jpg": {
-    "supplier_name": "Kaveri Seals and Gaskets",
-    "supplier_gstin": "29AAGCK4321H1Z9",
+    "supplier_name": "Shree Motors & Winding",
+    "supplier_gstin": "27AAKFS5678G1Z",
     "buyer_gstin": "27AAACV9876K1Z3",
-    "invoice_number": "KAV/26-27/1004",
+    "invoice_number": "SHR/26-27/1004",
     "invoice_date": "2026-10-03",
     "line_items": [
       {
-        "description": "Motor winding wire 1kg",
-        "hsn_code": "8544",
-        "quantity": 2.0,
-        "unit_price": 980.0,
-        "taxable_value": 1960.0,
+        "description": "Impeller VP-100",
+        "hsn_code": "8413",
+        "quantity": 10.0,
+        "unit_price": 1450.0,
+        "taxable_value": 14500.0,
         "gst_rate": 18.0
       }
     ],
-    "cgst": 0.0,
-    "sgst": 0.0,
-    "igst": 352.8,
-    "total_amount": 2812.8,
-    "broken": "total"
+    "cgst": 1305.0,
+    "sgst": 1305.0,
+    "igst": 0.0,
+    "total_amount": 17110.0,
+    "bank_account": "50200055667788",
+    "broken": "gstin"
   },
   "inv_005.jpg": {
     "supplier_name": "Deccan Castings Pvt Ltd",
@@ -156,90 +145,6 @@
     "invoice_number": "DEC/26-27/1005",
     "invoice_date": "2026-10-03",
     "line_items": [
-      {
-        "description": "Impeller VP-100",
-        "hsn_code": "8413",
-        "quantity": 8.0,
-        "unit_price": 1450.0,
-        "taxable_value": 11600.0,
-        "gst_rate": 18.0
-      },
-      {
-        "description": "Motor winding wire 1kg",
-        "hsn_code": "8544",
-        "quantity": 9.0,
-        "unit_price": 980.0,
-        "taxable_value": 8820.0,
-        "gst_rate": 18.0
-      },
-      {
-        "description": "Pump casing VS-200",
-        "hsn_code": "8413",
-        "quantity": 7.0,
-        "unit_price": 5200.0,
-        "taxable_value": 36400.0,
-        "gst_rate": 18.0
-      }
-    ],
-    "cgst": 5113.8,
-    "sgst": 5113.8,
-    "igst": 0.0,
-    "total_amount": 67047.6,
-    "broken": null
-  },
-  "inv_006.pdf": {
-    "supplier_name": "Shree Motors & Winding",
-    "supplier_gstin": "27AAKFS5678G1Z",
-    "buyer_gstin": "27AAACV9876K1Z3",
-    "invoice_number": "SHR/26-27/1006",
-    "invoice_date": "2026-10-03",
-    "line_items": [
-      {
-        "description": "Pump casing VS-200",
-        "hsn_code": "8413",
-        "quantity": 4.0,
-        "unit_price": 5200.0,
-        "taxable_value": 20800.0,
-        "gst_rate": 18.0
-      },
-      {
-        "description": "Mechanical seal 25mm",
-        "hsn_code": "8484",
-        "quantity": 3.0,
-        "unit_price": 620.0,
-        "taxable_value": 1860.0,
-        "gst_rate": 18.0
-      },
-      {
-        "description": "Motor winding wire 1kg",
-        "hsn_code": "8544",
-        "quantity": 4.0,
-        "unit_price": 980.0,
-        "taxable_value": 3920.0,
-        "gst_rate": 18.0
-      }
-    ],
-    "cgst": 2392.2,
-    "sgst": 2392.2,
-    "igst": 0.0,
-    "total_amount": 31364.4,
-    "broken": "gstin"
-  },
-  "inv_007.pdf": {
-    "supplier_name": "Deccan Castings Pvt Ltd",
-    "supplier_gstin": "27AABCD1234E1Z5",
-    "buyer_gstin": "27AAACV9876K1Z3",
-    "invoice_number": "DEC/26-27/1007",
-    "invoice_date": "2026-10-03",
-    "line_items": [
-      {
-        "description": "Motor winding wire 1kg",
-        "hsn_code": "8544",
-        "quantity": 6.0,
-        "unit_price": 980.0,
-        "taxable_value": 5880.0,
-        "gst_rate": 18.0
-      },
       {
         "description": "Pump casing VS-200",
         "hsn_code": "8413",
@@ -251,16 +156,79 @@
       {
         "description": "Mechanical seal 25mm",
         "hsn_code": "8484",
-        "quantity": 5.0,
+        "quantity": 10.0,
         "unit_price": 620.0,
-        "taxable_value": 3100.0,
+        "taxable_value": 6200.0,
         "gst_rate": 18.0
       }
     ],
-    "cgst": 4552.2,
-    "sgst": 4552.2,
+    "cgst": 4302.0,
+    "sgst": 4302.0,
     "igst": 0.0,
-    "total_amount": 59684.4,
+    "total_amount": 56404.0,
+    "bank_account": "50200011223344",
+    "broken": null
+  },
+  "inv_006.pdf": {
+    "supplier_name": "Shree Motors & Winding",
+    "supplier_gstin": "27AAKFS5678G1Z2",
+    "buyer_gstin": "27AAACV9876K1Z3",
+    "invoice_number": "SHR/26-27/1006",
+    "invoice_date": "2026-10-03",
+    "line_items": [
+      {
+        "description": "Mechanical seal 25mm",
+        "hsn_code": "8484",
+        "quantity": 4.0,
+        "unit_price": 620.0,
+        "taxable_value": 2480.0,
+        "gst_rate": 18.0
+      },
+      {
+        "description": "Impeller VP-100",
+        "hsn_code": "8413",
+        "quantity": 2.0,
+        "unit_price": 1450.0,
+        "taxable_value": 2900.0,
+        "gst_rate": 18.0
+      }
+    ],
+    "cgst": 484.2,
+    "sgst": 484.2,
+    "igst": 0.0,
+    "total_amount": 6348.4,
+    "bank_account": "91877762098351",
+    "broken": "bank"
+  },
+  "inv_007.pdf": {
+    "supplier_name": "Kaveri Seals and Gaskets",
+    "supplier_gstin": "29AAGCK4321H1Z9",
+    "buyer_gstin": "27AAACV9876K1Z3",
+    "invoice_number": "KAV/26-27/1007",
+    "invoice_date": "2026-10-03",
+    "line_items": [
+      {
+        "description": "Motor winding wire 1kg",
+        "hsn_code": "8544",
+        "quantity": 8.0,
+        "unit_price": 980.0,
+        "taxable_value": 7840.0,
+        "gst_rate": 18.0
+      },
+      {
+        "description": "Pump casing VS-200",
+        "hsn_code": "8413",
+        "quantity": 5.0,
+        "unit_price": 5200.0,
+        "taxable_value": 26000.0,
+        "gst_rate": 18.0
+      }
+    ],
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 6091.2,
+    "total_amount": 39931.2,
+    "bank_account": "50200099001122",
     "broken": null
   },
   "inv_008.pdf": {
@@ -283,58 +251,69 @@
     "sgst": 0.0,
     "igst": 2349.0,
     "total_amount": 15399.0,
+    "bank_account": "50200099001122",
     "broken": null
   },
   "inv_009.pdf": {
-    "supplier_name": "Shree Motors & Winding",
-    "supplier_gstin": "27AAKFS5678G1Z2",
+    "supplier_name": "Kaveri Seals and Gaskets",
+    "supplier_gstin": "29AAGCK4321H1Z9",
     "buyer_gstin": "27AAACV9876K1Z3",
-    "invoice_number": "SHR/26-27/1009",
+    "invoice_number": "KAV/26-27/1007",
     "invoice_date": "2026-10-03",
     "line_items": [
       {
         "description": "Motor winding wire 1kg",
         "hsn_code": "8544",
-        "quantity": 3.0,
+        "quantity": 8.0,
         "unit_price": 980.0,
-        "taxable_value": 3040.0,
-        "gst_rate": 18.0
-      }
-    ],
-    "cgst": 264.6,
-    "sgst": 264.6,
-    "igst": 0.0,
-    "total_amount": 3469.2,
-    "broken": "line_math"
-  },
-  "inv_010.pdf": {
-    "supplier_name": "Shree Motors & Winding",
-    "supplier_gstin": "27AAKFS5678G1Z2",
-    "buyer_gstin": "27AAACV9876K1Z3",
-    "invoice_number": "SHR/26-27/1010",
-    "invoice_date": "2026-10-03",
-    "line_items": [
-      {
-        "description": "Impeller VP-100",
-        "hsn_code": "8413",
-        "quantity": 2.0,
-        "unit_price": 1450.0,
-        "taxable_value": 2900.0,
+        "taxable_value": 7840.0,
         "gst_rate": 18.0
       },
       {
-        "description": "Motor winding wire 1kg",
-        "hsn_code": "8544",
-        "quantity": 9.0,
-        "unit_price": 980.0,
-        "taxable_value": 8820.0,
+        "description": "Pump casing VS-200",
+        "hsn_code": "8413",
+        "quantity": 5.0,
+        "unit_price": 5200.0,
+        "taxable_value": 26000.0,
         "gst_rate": 18.0
       }
     ],
-    "cgst": 1054.8,
-    "sgst": 1054.8,
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 6091.2,
+    "total_amount": 39931.2,
+    "bank_account": "50200099001122",
+    "broken": "copy"
+  },
+  "inv_010.pdf": {
+    "supplier_name": "Deccan Castings Pvt Ltd",
+    "supplier_gstin": "27AABCD1234E1Z5",
+    "buyer_gstin": "27AAACV9876K1Z3",
+    "invoice_number": "DEC/26-27/1010",
+    "invoice_date": "2026-10-03",
+    "line_items": [
+      {
+        "description": "Mechanical seal 25mm",
+        "hsn_code": "8484",
+        "quantity": 7.0,
+        "unit_price": 620.0,
+        "taxable_value": 4340.0,
+        "gst_rate": 18.0
+      },
+      {
+        "description": "Pump casing VS-200",
+        "hsn_code": "8413",
+        "quantity": 1.0,
+        "unit_price": 5200.0,
+        "taxable_value": 5200.0,
+        "gst_rate": 18.0
+      }
+    ],
+    "cgst": 858.6,
+    "sgst": 858.6,
     "igst": 0.0,
-    "total_amount": 13829.6,
+    "total_amount": 11257.2,
+    "bank_account": "50200011223344",
     "broken": null
   },
   "inv_011.pdf": {
@@ -351,43 +330,28 @@
         "unit_price": 980.0,
         "taxable_value": 5880.0,
         "gst_rate": 18.0
-      },
-      {
-        "description": "Pump casing VS-200",
-        "hsn_code": "8413",
-        "quantity": 10.0,
-        "unit_price": 5200.0,
-        "taxable_value": 52000.0,
-        "gst_rate": 18.0
       }
     ],
     "cgst": 0.0,
     "sgst": 0.0,
-    "igst": 10418.4,
-    "total_amount": 68298.4,
+    "igst": 1058.4,
+    "total_amount": 6938.4,
+    "bank_account": "50200099001122",
     "broken": null
   },
   "inv_012.pdf": {
-    "supplier_name": "Shree Motors & Winding",
-    "supplier_gstin": "27AAKFS5678G1Z2",
+    "supplier_name": "Kaveri Seals and Gaskets",
+    "supplier_gstin": "29AAGCK4321H1Z9",
     "buyer_gstin": "27AAACV9876K1Z3",
-    "invoice_number": "SHR/26-27/1012",
+    "invoice_number": "KAV/26-27/1012",
     "invoice_date": "2026-10-03",
     "line_items": [
       {
         "description": "Pump casing VS-200",
         "hsn_code": "8413",
-        "quantity": 5.0,
-        "unit_price": 5200.0,
-        "taxable_value": 26000.0,
-        "gst_rate": 18.0
-      },
-      {
-        "description": "Impeller VP-100",
-        "hsn_code": "8413",
         "quantity": 8.0,
-        "unit_price": 1450.0,
-        "taxable_value": 11600.0,
+        "unit_price": 5200.0,
+        "taxable_value": 41600.0,
         "gst_rate": 18.0
       },
       {
@@ -399,17 +363,49 @@
         "gst_rate": 18.0
       }
     ],
-    "cgst": 3560.4,
-    "sgst": 3560.4,
-    "igst": 0.0,
-    "total_amount": 46680.8,
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 7840.8,
+    "total_amount": 51400.8,
+    "bank_account": "50200099001122",
     "broken": null
   },
-  "inv_013.jpg": {
+  "inv_013.pdf": {
     "supplier_name": "Deccan Castings Pvt Ltd",
     "supplier_gstin": "27AABCD1234E1Z5",
     "buyer_gstin": "27AAACV9876K1Z3",
     "invoice_number": "DEC/26-27/1013",
+    "invoice_date": "2026-10-03",
+    "line_items": [
+      {
+        "description": "Pump casing VS-200",
+        "hsn_code": "8413",
+        "quantity": 2.0,
+        "unit_price": 5200.0,
+        "taxable_value": 10500.0,
+        "gst_rate": 18.0
+      },
+      {
+        "description": "Motor winding wire 1kg",
+        "hsn_code": "8544",
+        "quantity": 1.0,
+        "unit_price": 980.0,
+        "taxable_value": 980.0,
+        "gst_rate": 18.0
+      }
+    ],
+    "cgst": 1024.2,
+    "sgst": 1024.2,
+    "igst": 0.0,
+    "total_amount": 13428.4,
+    "bank_account": "50200011223344",
+    "broken": "line_math"
+  },
+  "inv_014.pdf": {
+    "supplier_name": "Kaveri Seals and Gaskets",
+    "supplier_gstin": "29AAGCK4321H1Z9",
+    "buyer_gstin": "27AAACV9876K1Z3",
+    "invoice_number": "KAV/26-27/1014",
     "invoice_date": "2026-10-03",
     "line_items": [
       {
@@ -437,40 +433,11 @@
         "gst_rate": 18.0
       }
     ],
-    "cgst": 4051.8,
-    "sgst": 4051.8,
-    "igst": 0.0,
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 8103.6,
     "total_amount": 53123.6,
-    "broken": null
-  },
-  "inv_014.pdf": {
-    "supplier_name": "Shree Motors & Winding",
-    "supplier_gstin": "27AAKFS5678G1Z2",
-    "buyer_gstin": "27AAACV9876K1Z3",
-    "invoice_number": "SHR/26-27/1014",
-    "invoice_date": "2026-10-03",
-    "line_items": [
-      {
-        "description": "Mechanical seal 25mm",
-        "hsn_code": "8484",
-        "quantity": 2.0,
-        "unit_price": 620.0,
-        "taxable_value": 1240.0,
-        "gst_rate": 18.0
-      },
-      {
-        "description": "Motor winding wire 1kg",
-        "hsn_code": "8544",
-        "quantity": 8.0,
-        "unit_price": 980.0,
-        "taxable_value": 7840.0,
-        "gst_rate": 18.0
-      }
-    ],
-    "cgst": 817.2,
-    "sgst": 817.2,
-    "igst": 0.0,
-    "total_amount": 10714.4,
+    "bank_account": "50200099001122",
     "broken": null
   },
   "inv_015.jpg": {
@@ -483,46 +450,56 @@
       {
         "description": "Motor winding wire 1kg",
         "hsn_code": "8544",
-        "quantity": 3.0,
+        "quantity": 10.0,
         "unit_price": 980.0,
-        "taxable_value": 2940.0,
-        "gst_rate": 18.0
-      }
-    ],
-    "cgst": 264.6,
-    "sgst": 264.6,
-    "igst": 0.0,
-    "total_amount": 3469.2,
-    "broken": null
-  },
-  "inv_016.pdf": {
-    "supplier_name": "Shree Motors & Winding",
-    "supplier_gstin": "27AAKFS5678G1Z2",
-    "buyer_gstin": "27AAACV9876K1Z3",
-    "invoice_number": "SHR/26-27/1016",
-    "invoice_date": "2026-10-03",
-    "line_items": [
-      {
-        "description": "Pump casing VS-200",
-        "hsn_code": "8413",
-        "quantity": 3.0,
-        "unit_price": 5200.0,
-        "taxable_value": 15600.0,
+        "taxable_value": 9800.0,
         "gst_rate": 18.0
       },
       {
         "description": "Impeller VP-100",
         "hsn_code": "8413",
-        "quantity": 8.0,
+        "quantity": 2.0,
         "unit_price": 1450.0,
-        "taxable_value": 11600.0,
+        "taxable_value": 2900.0,
         "gst_rate": 18.0
       }
     ],
-    "cgst": 2448.0,
-    "sgst": 2448.0,
+    "cgst": 1143.0,
+    "sgst": 1143.0,
     "igst": 0.0,
-    "total_amount": 32096.0,
+    "total_amount": 14986.0,
+    "bank_account": "50200011223344",
+    "broken": null
+  },
+  "inv_016.pdf": {
+    "supplier_name": "Deccan Castings Pvt Ltd",
+    "supplier_gstin": "27AABCD1234E1Z5",
+    "buyer_gstin": "27AAACV9876K1Z3",
+    "invoice_number": "DEC/26-27/1016",
+    "invoice_date": "2026-10-03",
+    "line_items": [
+      {
+        "description": "Mechanical seal 25mm",
+        "hsn_code": "8484",
+        "quantity": 4.0,
+        "unit_price": 620.0,
+        "taxable_value": 2480.0,
+        "gst_rate": 18.0
+      },
+      {
+        "description": "Motor winding wire 1kg",
+        "hsn_code": "8544",
+        "quantity": 7.0,
+        "unit_price": 980.0,
+        "taxable_value": 6860.0,
+        "gst_rate": 18.0
+      }
+    ],
+    "cgst": 840.6,
+    "sgst": 840.6,
+    "igst": 0.0,
+    "total_amount": 11021.2,
+    "bank_account": "50200011223344",
     "broken": null
   },
   "inv_017.pdf": {
@@ -533,79 +510,119 @@
     "invoice_date": "2026-10-03",
     "line_items": [
       {
-        "description": "Motor winding wire 1kg",
-        "hsn_code": "8544",
-        "quantity": 9.0,
-        "unit_price": 980.0,
-        "taxable_value": 8820.0,
-        "gst_rate": 18.0
-      },
-      {
         "description": "Impeller VP-100",
         "hsn_code": "8413",
-        "quantity": 5.0,
+        "quantity": 8.0,
         "unit_price": 1450.0,
-        "taxable_value": 7250.0,
+        "taxable_value": 11600.0,
         "gst_rate": 18.0
       },
-      {
-        "description": "Mechanical seal 25mm",
-        "hsn_code": "8484",
-        "quantity": 7.0,
-        "unit_price": 620.0,
-        "taxable_value": 4340.0,
-        "gst_rate": 18.0
-      }
-    ],
-    "cgst": 1836.9,
-    "sgst": 1836.9,
-    "igst": 0.0,
-    "total_amount": 24083.8,
-    "broken": null
-  },
-  "inv_018.pdf": {
-    "supplier_name": "Shree Motors & Winding",
-    "supplier_gstin": "27AAKFS5678G1Z2",
-    "buyer_gstin": "27AAACV9876K1Z3",
-    "invoice_number": "SHR/26-27/1018",
-    "invoice_date": "2026-10-03",
-    "line_items": [
       {
         "description": "Pump casing VS-200",
         "hsn_code": "8413",
-        "quantity": 2.0,
+        "quantity": 7.0,
         "unit_price": 5200.0,
-        "taxable_value": 10400.0,
-        "gst_rate": 18.0
-      },
-      {
-        "description": "Impeller VP-100",
-        "hsn_code": "8413",
-        "quantity": 3.0,
-        "unit_price": 1450.0,
-        "taxable_value": 4350.0,
-        "gst_rate": 18.0
-      },
-      {
-        "description": "Motor winding wire 1kg",
-        "hsn_code": "8544",
-        "quantity": 3.0,
-        "unit_price": 980.0,
-        "taxable_value": 2940.0,
+        "taxable_value": 36400.0,
         "gst_rate": 18.0
       }
     ],
-    "cgst": 1592.1,
-    "sgst": 1592.1,
+    "cgst": 4320.0,
+    "sgst": 4320.0,
     "igst": 0.0,
-    "total_amount": 20874.2,
+    "total_amount": 56640.0,
+    "bank_account": "50200055667788",
+    "broken": null
+  },
+  "inv_018.pdf": {
+    "supplier_name": "Kaveri Seals and Gaskets",
+    "supplier_gstin": "29AAGCK4321H1Z9",
+    "buyer_gstin": "27AAACV9876K1Z3",
+    "invoice_number": "KAV/26-27/1018",
+    "invoice_date": "2026-10-03",
+    "line_items": [
+      {
+        "description": "Mechanical seal 25mm",
+        "hsn_code": "8484",
+        "quantity": 9.0,
+        "unit_price": 620.0,
+        "taxable_value": 5580.0,
+        "gst_rate": 18.0
+      },
+      {
+        "description": "Pump casing VS-200",
+        "hsn_code": "8413",
+        "quantity": 5.0,
+        "unit_price": 5200.0,
+        "taxable_value": 26000.0,
+        "gst_rate": 18.0
+      }
+    ],
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 5684.4,
+    "total_amount": 37264.4,
+    "bank_account": "50200099001122",
     "broken": null
   },
   "inv_019.pdf": {
+    "supplier_name": "Kaveri Seals and Gaskets",
+    "supplier_gstin": "29AAGCK4321H1Z9",
+    "buyer_gstin": "27AAACV9876K1Z3",
+    "invoice_number": "KAV/26-27/1019",
+    "invoice_date": "2026-10-03",
+    "line_items": [
+      {
+        "description": "Motor winding wire 1kg",
+        "hsn_code": "8544",
+        "quantity": 7.0,
+        "unit_price": 980.0,
+        "taxable_value": 6860.0,
+        "gst_rate": 18.0
+      },
+      {
+        "description": "Pump casing VS-200",
+        "hsn_code": "8413",
+        "quantity": 4.0,
+        "unit_price": 5200.0,
+        "taxable_value": 20800.0,
+        "gst_rate": 18.0
+      }
+    ],
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 4978.8,
+    "total_amount": 32638.8,
+    "bank_account": "50200099001122",
+    "broken": null
+  },
+  "inv_020.pdf": {
     "supplier_name": "Deccan Castings Pvt Ltd",
     "supplier_gstin": "27AABCD1234E1Z5",
     "buyer_gstin": "27AAACV9876K1Z3",
-    "invoice_number": "DEC/26-27/1019",
+    "invoice_number": "DEC/26-27/1020",
+    "invoice_date": "2026-10-03",
+    "line_items": [
+      {
+        "description": "Mechanical seal 25mm",
+        "hsn_code": "8484",
+        "quantity": 3.0,
+        "unit_price": 620.0,
+        "taxable_value": 1860.0,
+        "gst_rate": 18.0
+      }
+    ],
+    "cgst": 167.4,
+    "sgst": 167.4,
+    "igst": 0.0,
+    "total_amount": 2694.8,
+    "bank_account": "50200011223344",
+    "broken": "total"
+  },
+  "inv_021.pdf": {
+    "supplier_name": "Deccan Castings Pvt Ltd",
+    "supplier_gstin": "27AABCD1234E1Z5",
+    "buyer_gstin": "27AAACV9876K1Z3",
+    "invoice_number": "DEC/26-27/1021",
     "invoice_date": "2026-10-03",
     "line_items": [
       {
@@ -637,13 +654,14 @@
     "sgst": 3289.5,
     "igst": 0.0,
     "total_amount": 43129.0,
+    "bank_account": "50200011223344",
     "broken": null
   },
-  "inv_020.pdf": {
+  "inv_022.pdf": {
     "supplier_name": "Shree Motors & Winding",
     "supplier_gstin": "27AAKFS5678G1Z2",
     "buyer_gstin": "27AAACV9876K1Z3",
-    "invoice_number": "SHR/26-27/1020",
+    "invoice_number": "SHR/26-27/1022",
     "invoice_date": "2026-10-03",
     "line_items": [
       {
@@ -658,14 +676,15 @@
     "cgst": 390.6,
     "sgst": 390.6,
     "igst": 0.0,
-    "total_amount": 5621.2,
-    "broken": "total"
+    "total_amount": 5121.2,
+    "bank_account": "50200055667788",
+    "broken": null
   },
-  "inv_021.pdf": {
+  "inv_023.pdf": {
     "supplier_name": "Kaveri Seals and Gaskets",
-    "supplier_gstin": "29AAGCK4321H1Z9",
+    "supplier_gstin": "29AAGCK4321H1Z",
     "buyer_gstin": "27AAACV9876K1Z3",
-    "invoice_number": "KAV/26-27/1021",
+    "invoice_number": "KAV/26-27/1023",
     "invoice_date": "2026-10-03",
     "line_items": [
       {
@@ -689,13 +708,14 @@
     "sgst": 0.0,
     "igst": 4197.6,
     "total_amount": 27517.6,
-    "broken": null
+    "bank_account": "50200099001122",
+    "broken": "gstin"
   },
-  "inv_022.pdf": {
+  "inv_024.pdf": {
     "supplier_name": "Kaveri Seals and Gaskets",
     "supplier_gstin": "29AAGCK4321H1Z9",
     "buyer_gstin": "27AAACV9876K1Z3",
-    "invoice_number": "KAV/26-27/1022",
+    "invoice_number": "KAV/26-27/1024",
     "invoice_date": "2026-10-03",
     "line_items": [
       {
@@ -727,13 +747,14 @@
     "sgst": 0.0,
     "igst": 3843.0,
     "total_amount": 25193.0,
+    "bank_account": "50200099001122",
     "broken": null
   },
-  "inv_023.pdf": {
+  "inv_025.pdf": {
     "supplier_name": "Deccan Castings Pvt Ltd",
-    "supplier_gstin": "27AABCD1234E1Z",
+    "supplier_gstin": "27AABCD1234E1Z5",
     "buyer_gstin": "27AAACV9876K1Z3",
-    "invoice_number": "DEC/26-27/1023",
+    "invoice_number": "DEC/26-27/1025",
     "invoice_date": "2026-10-03",
     "line_items": [
       {
@@ -757,23 +778,62 @@
     "sgst": 2133.0,
     "igst": 0.0,
     "total_amount": 27966.0,
-    "broken": "gstin"
+    "bank_account": "91875229115149",
+    "broken": "bank"
   },
-  "inv_024.pdf": {
+  "inv_026.jpg": {
+    "supplier_name": "Shree Motors & Winding",
+    "supplier_gstin": "27AAKFS5678G1Z2",
+    "buyer_gstin": "27AAACV9876K1Z3",
+    "invoice_number": "SHR/26-27/1026",
+    "invoice_date": "2026-10-03",
+    "line_items": [
+      {
+        "description": "Impeller VP-100",
+        "hsn_code": "8413",
+        "quantity": 6.0,
+        "unit_price": 1450.0,
+        "taxable_value": 8700.0,
+        "gst_rate": 18.0
+      }
+    ],
+    "cgst": 783.0,
+    "sgst": 783.0,
+    "igst": 0.0,
+    "total_amount": 10266.0,
+    "bank_account": "50200055667788",
+    "broken": null
+  },
+  "inv_027.jpg": {
     "supplier_name": "Deccan Castings Pvt Ltd",
     "supplier_gstin": "27AABCD1234E1Z5",
     "buyer_gstin": "27AAACV9876K1Z3",
-    "invoice_number": "DEC/26-27/1024",
+    "invoice_number": "DEC/26-27/1027",
     "invoice_date": "2026-10-03",
     "line_items": [
       {
         "description": "Mechanical seal 25mm",
         "hsn_code": "8484",
-        "quantity": 6.0,
+        "quantity": 9.0,
         "unit_price": 620.0,
-        "taxable_value": 3720.0,
+        "taxable_value": 5580.0,
         "gst_rate": 18.0
-      },
+      }
+    ],
+    "cgst": 502.2,
+    "sgst": 502.2,
+    "igst": 0.0,
+    "total_amount": 6584.4,
+    "bank_account": "50200011223344",
+    "broken": null
+  },
+  "inv_028.pdf": {
+    "supplier_name": "Shree Motors & Winding",
+    "supplier_gstin": "27AAKFS5678G1Z2",
+    "buyer_gstin": "27AAACV9876K1Z3",
+    "invoice_number": "SHR/26-27/1028",
+    "invoice_date": "2026-10-03",
+    "line_items": [
       {
         "description": "Impeller VP-100",
         "hsn_code": "8413",
@@ -781,79 +841,36 @@
         "unit_price": 1450.0,
         "taxable_value": 14500.0,
         "gst_rate": 18.0
-      }
-    ],
-    "cgst": 1639.8,
-    "sgst": 1639.8,
-    "igst": 0.0,
-    "total_amount": 21499.6,
-    "broken": null
-  },
-  "inv_025.pdf": {
-    "supplier_name": "Deccan Castings Pvt Ltd",
-    "supplier_gstin": "27AABCD1234E1Z5",
-    "buyer_gstin": "27AAACV9876K1Z3",
-    "invoice_number": "DEC/26-27/1025",
-    "invoice_date": "2026-10-03",
-    "line_items": [
-      {
-        "description": "Impeller VP-100",
-        "hsn_code": "8413",
-        "quantity": 10.0,
-        "unit_price": 1450.0,
-        "taxable_value": 14600.0,
-        "gst_rate": 18.0
-      }
-    ],
-    "cgst": 1305.0,
-    "sgst": 1305.0,
-    "igst": 0.0,
-    "total_amount": 17110.0,
-    "broken": "line_math"
-  },
-  "inv_026.jpg": {
-    "supplier_name": "Deccan Castings Pvt Ltd",
-    "supplier_gstin": "27AABCD1234E1Z5",
-    "buyer_gstin": "27AAACV9876K1Z3",
-    "invoice_number": "DEC/26-27/1026",
-    "invoice_date": "2026-10-03",
-    "line_items": [
-      {
-        "description": "Impeller VP-100",
-        "hsn_code": "8413",
-        "quantity": 2.0,
-        "unit_price": 1450.0,
-        "taxable_value": 2900.0,
-        "gst_rate": 18.0
-      },
-      {
-        "description": "Mechanical seal 25mm",
-        "hsn_code": "8484",
-        "quantity": 4.0,
-        "unit_price": 620.0,
-        "taxable_value": 2480.0,
-        "gst_rate": 18.0
       },
       {
         "description": "Pump casing VS-200",
         "hsn_code": "8413",
-        "quantity": 10.0,
+        "quantity": 7.0,
         "unit_price": 5200.0,
-        "taxable_value": 52000.0,
+        "taxable_value": 36400.0,
+        "gst_rate": 18.0
+      },
+      {
+        "description": "Motor winding wire 1kg",
+        "hsn_code": "8544",
+        "quantity": 3.0,
+        "unit_price": 980.0,
+        "taxable_value": 2940.0,
         "gst_rate": 18.0
       }
     ],
-    "cgst": 5164.2,
-    "sgst": 5164.2,
+    "cgst": 4845.6,
+    "sgst": 4845.6,
     "igst": 0.0,
-    "total_amount": 67708.4,
+    "total_amount": 63531.2,
+    "bank_account": "50200055667788",
     "broken": null
   },
-  "inv_027.jpg": {
+  "inv_029.pdf": {
     "supplier_name": "Kaveri Seals and Gaskets",
     "supplier_gstin": "29AAGCK4321H1Z9",
     "buyer_gstin": "27AAACV9876K1Z3",
-    "invoice_number": "KAV/26-27/1027",
+    "invoice_number": "KAV/26-27/1029",
     "invoice_date": "2026-10-03",
     "line_items": [
       {
@@ -877,65 +894,68 @@
     "sgst": 0.0,
     "igst": 8546.4,
     "total_amount": 56026.4,
+    "bank_account": "50200099001122",
     "broken": null
   },
-  "inv_028.pdf": {
-    "supplier_name": "Shree Motors & Winding",
-    "supplier_gstin": "27AAKFS5678G1Z2",
+  "inv_030.pdf": {
+    "supplier_name": "Deccan Castings Pvt Ltd",
+    "supplier_gstin": "27AABCD1234E1Z5",
     "buyer_gstin": "27AAACV9876K1Z3",
-    "invoice_number": "SHR/26-27/1028",
+    "invoice_number": "DEC/26-27/1030",
     "invoice_date": "2026-10-03",
     "line_items": [
       {
         "description": "Pump casing VS-200",
         "hsn_code": "8413",
-        "quantity": 5.0,
+        "quantity": 8.0,
         "unit_price": 5200.0,
-        "taxable_value": 26000.0,
-        "gst_rate": 18.0
-      },
-      {
-        "description": "Mechanical seal 25mm",
-        "hsn_code": "8484",
-        "quantity": 2.0,
-        "unit_price": 620.0,
-        "taxable_value": 1240.0,
+        "taxable_value": 41600.0,
         "gst_rate": 18.0
       }
     ],
-    "cgst": 2451.6,
-    "sgst": 2451.6,
+    "cgst": 3744.0,
+    "sgst": 3744.0,
     "igst": 0.0,
-    "total_amount": 32143.2,
+    "total_amount": 49088.0,
+    "bank_account": "50200011223344",
     "broken": null
   },
-  "inv_029.pdf": {
-    "supplier_name": "Deccan Castings Pvt Ltd",
-    "supplier_gstin": "27AABCD1234E1Z5",
+  "inv_031.pdf": {
+    "supplier_name": "Shree Motors & Winding",
+    "supplier_gstin": "27AAKFS5678G1Z2",
     "buyer_gstin": "27AAACV9876K1Z3",
-    "invoice_number": "DEC/26-27/1029",
+    "invoice_number": "SHR/26-27/1031",
     "invoice_date": "2026-10-03",
     "line_items": [
       {
         "description": "Motor winding wire 1kg",
         "hsn_code": "8544",
-        "quantity": 5.0,
+        "quantity": 3.0,
         "unit_price": 980.0,
-        "taxable_value": 4900.0,
+        "taxable_value": 2940.0,
+        "gst_rate": 18.0
+      },
+      {
+        "description": "Impeller VP-100",
+        "hsn_code": "8413",
+        "quantity": 2.0,
+        "unit_price": 1450.0,
+        "taxable_value": 2900.0,
         "gst_rate": 18.0
       }
     ],
-    "cgst": 441.0,
-    "sgst": 441.0,
+    "cgst": 525.6,
+    "sgst": 525.6,
     "igst": 0.0,
-    "total_amount": 5782.0,
+    "total_amount": 6891.2,
+    "bank_account": "50200055667788",
     "broken": null
   },
-  "inv_030.pdf": {
-    "supplier_name": "Shree Motors & Winding",
-    "supplier_gstin": "27AAKFS5678G1Z2",
+  "inv_032.pdf": {
+    "supplier_name": "Deccan Castings Pvt Ltd",
+    "supplier_gstin": "27AABCD1234E1Z5",
     "buyer_gstin": "27AAACV9876K1Z3",
-    "invoice_number": "SHR/26-27/1030",
+    "invoice_number": "DEC/26-27/1016",
     "invoice_date": "2026-10-03",
     "line_items": [
       {
@@ -949,31 +969,78 @@
       {
         "description": "Motor winding wire 1kg",
         "hsn_code": "8544",
+        "quantity": 7.0,
+        "unit_price": 980.0,
+        "taxable_value": 6860.0,
+        "gst_rate": 18.0
+      }
+    ],
+    "cgst": 840.6,
+    "sgst": 840.6,
+    "igst": 0.0,
+    "total_amount": 11021.2,
+    "bank_account": "50200011223344",
+    "broken": "copy"
+  },
+  "inv_033.pdf": {
+    "supplier_name": "Kaveri Seals and Gaskets",
+    "supplier_gstin": "29AAGCK4321H1Z9",
+    "buyer_gstin": "27AAACV9876K1Z3",
+    "invoice_number": "KAV/26-27/1033",
+    "invoice_date": "2026-10-03",
+    "line_items": [
+      {
+        "description": "Pump casing VS-200",
+        "hsn_code": "8413",
+        "quantity": 3.0,
+        "unit_price": 5200.0,
+        "taxable_value": 15600.0,
+        "gst_rate": 18.0
+      },
+      {
+        "description": "Motor winding wire 1kg",
+        "hsn_code": "8544",
         "quantity": 9.0,
         "unit_price": 980.0,
         "taxable_value": 8820.0,
         "gst_rate": 18.0
-      },
-      {
-        "description": "Impeller VP-100",
-        "hsn_code": "8413",
-        "quantity": 6.0,
-        "unit_price": 1450.0,
-        "taxable_value": 8700.0,
-        "gst_rate": 18.0
       }
     ],
-    "cgst": 1800.0,
-    "sgst": 1800.0,
-    "igst": 0.0,
-    "total_amount": 23600.0,
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 4395.6,
+    "total_amount": 28815.6,
+    "bank_account": "50200099001122",
     "broken": null
   },
-  "inv_031.pdf": {
+  "inv_034.pdf": {
     "supplier_name": "Deccan Castings Pvt Ltd",
     "supplier_gstin": "27AABCD1234E1Z5",
     "buyer_gstin": "27AAACV9876K1Z3",
-    "invoice_number": "DEC/26-27/1031",
+    "invoice_number": "DEC/26-27/1034",
+    "invoice_date": "2026-10-03",
+    "line_items": [
+      {
+        "description": "Motor winding wire 1kg",
+        "hsn_code": "8544",
+        "quantity": 3.0,
+        "unit_price": 980.0,
+        "taxable_value": 3040.0,
+        "gst_rate": 18.0
+      }
+    ],
+    "cgst": 264.6,
+    "sgst": 264.6,
+    "igst": 0.0,
+    "total_amount": 3469.2,
+    "bank_account": "50200011223344",
+    "broken": "line_math"
+  },
+  "inv_035.jpg": {
+    "supplier_name": "Kaveri Seals and Gaskets",
+    "supplier_gstin": "29AAGCK4321H1Z9",
+    "buyer_gstin": "27AAACV9876K1Z3",
+    "invoice_number": "KAV/26-27/1035",
     "invoice_date": "2026-10-03",
     "line_items": [
       {
@@ -1001,39 +1068,49 @@
         "gst_rate": 18.0
       }
     ],
-    "cgst": 1204.2,
-    "sgst": 1204.2,
-    "igst": 0.0,
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 2408.4,
     "total_amount": 15788.4,
+    "bank_account": "50200099001122",
     "broken": null
   },
-  "inv_032.jpg": {
-    "supplier_name": "Shree Motors & Winding",
-    "supplier_gstin": "27AAKFS5678G1Z2",
+  "inv_036.jpg": {
+    "supplier_name": "Deccan Castings Pvt Ltd",
+    "supplier_gstin": "27AABCD1234E1Z5",
     "buyer_gstin": "27AAACV9876K1Z3",
-    "invoice_number": "SHR/26-27/1032",
+    "invoice_number": "DEC/26-27/1036",
     "invoice_date": "2026-10-03",
     "line_items": [
       {
+        "description": "Mechanical seal 25mm",
+        "hsn_code": "8484",
+        "quantity": 9.0,
+        "unit_price": 620.0,
+        "taxable_value": 5580.0,
+        "gst_rate": 18.0
+      },
+      {
         "description": "Motor winding wire 1kg",
         "hsn_code": "8544",
-        "quantity": 4.0,
+        "quantity": 9.0,
         "unit_price": 980.0,
-        "taxable_value": 3920.0,
+        "taxable_value": 8820.0,
         "gst_rate": 18.0
       }
     ],
-    "cgst": 352.8,
-    "sgst": 352.8,
+    "cgst": 1296.0,
+    "sgst": 1296.0,
     "igst": 0.0,
-    "total_amount": 4625.6,
+    "total_amount": 16992.0,
+    "bank_account": "50200011223344",
     "broken": null
   },
-  "inv_033.pdf": {
-    "supplier_name": "Kaveri Seals and Gaskets",
-    "supplier_gstin": "29AAGCK4321H1Z9",
+  "inv_037.pdf": {
+    "supplier_name": "Deccan Castings Pvt Ltd",
+    "supplier_gstin": "27AABCD1234E1Z5",
     "buyer_gstin": "27AAACV9876K1Z3",
-    "invoice_number": "KAV/26-27/1033",
+    "invoice_number": "DEC/26-27/1037",
     "invoice_date": "2026-10-03",
     "line_items": [
       {
@@ -1045,131 +1122,88 @@
         "gst_rate": 18.0
       },
       {
-        "description": "Motor winding wire 1kg",
-        "hsn_code": "8544",
-        "quantity": 4.0,
-        "unit_price": 980.0,
-        "taxable_value": 3920.0,
-        "gst_rate": 18.0
-      }
-    ],
-    "cgst": 0.0,
-    "sgst": 0.0,
-    "igst": 1152.0,
-    "total_amount": 7552.0,
-    "broken": null
-  },
-  "inv_034.pdf": {
-    "supplier_name": "Shree Motors & Winding",
-    "supplier_gstin": "27AAKFS5678G1Z2",
-    "buyer_gstin": "27AAACV9876K1Z3",
-    "invoice_number": "SHR/26-27/1034",
-    "invoice_date": "2026-10-03",
-    "line_items": [
-      {
-        "description": "Mechanical seal 25mm",
-        "hsn_code": "8484",
-        "quantity": 6.0,
-        "unit_price": 620.0,
-        "taxable_value": 3720.0,
-        "gst_rate": 18.0
-      },
-      {
-        "description": "Impeller VP-100",
-        "hsn_code": "8413",
-        "quantity": 1.0,
-        "unit_price": 1450.0,
-        "taxable_value": 1450.0,
-        "gst_rate": 18.0
-      },
-      {
-        "description": "Pump casing VS-200",
-        "hsn_code": "8413",
-        "quantity": 1.0,
-        "unit_price": 5200.0,
-        "taxable_value": 5200.0,
-        "gst_rate": 18.0
-      }
-    ],
-    "cgst": 933.3,
-    "sgst": 933.3,
-    "igst": 0.0,
-    "total_amount": 12736.6,
-    "broken": "total"
-  },
-  "inv_035.pdf": {
-    "supplier_name": "Shree Motors & Winding",
-    "supplier_gstin": "27AAKFS5678G1Z2",
-    "buyer_gstin": "27AAACV9876K1Z3",
-    "invoice_number": "SHR/26-27/1035",
-    "invoice_date": "2026-10-03",
-    "line_items": [
-      {
-        "description": "Motor winding wire 1kg",
-        "hsn_code": "8544",
-        "quantity": 10.0,
-        "unit_price": 980.0,
-        "taxable_value": 9800.0,
-        "gst_rate": 18.0
-      },
-      {
-        "description": "Impeller VP-100",
-        "hsn_code": "8413",
-        "quantity": 6.0,
-        "unit_price": 1450.0,
-        "taxable_value": 8700.0,
-        "gst_rate": 18.0
-      }
-    ],
-    "cgst": 1665.0,
-    "sgst": 1665.0,
-    "igst": 0.0,
-    "total_amount": 21830.0,
-    "broken": null
-  },
-  "inv_036.pdf": {
-    "supplier_name": "Shree Motors & Winding",
-    "supplier_gstin": "27AAKFS5678G1Z2",
-    "buyer_gstin": "27AAACV9876K1Z3",
-    "invoice_number": "SHR/26-27/1036",
-    "invoice_date": "2026-10-03",
-    "line_items": [
-      {
-        "description": "Motor winding wire 1kg",
-        "hsn_code": "8544",
-        "quantity": 4.0,
-        "unit_price": 980.0,
-        "taxable_value": 3920.0,
-        "gst_rate": 18.0
-      },
-      {
-        "description": "Mechanical seal 25mm",
-        "hsn_code": "8484",
-        "quantity": 2.0,
-        "unit_price": 620.0,
-        "taxable_value": 1240.0,
-        "gst_rate": 18.0
-      },
-      {
         "description": "Impeller VP-100",
         "hsn_code": "8413",
         "quantity": 4.0,
         "unit_price": 1450.0,
         "taxable_value": 5800.0,
         "gst_rate": 18.0
+      },
+      {
+        "description": "Pump casing VS-200",
+        "hsn_code": "8413",
+        "quantity": 9.0,
+        "unit_price": 5200.0,
+        "taxable_value": 46800.0,
+        "gst_rate": 18.0
       }
     ],
-    "cgst": 986.4,
-    "sgst": 986.4,
+    "cgst": 4957.2,
+    "sgst": 4957.2,
     "igst": 0.0,
-    "total_amount": 12932.8,
+    "total_amount": 65494.4,
+    "bank_account": "50200011223344",
+    "broken": "total"
+  },
+  "inv_038.pdf": {
+    "supplier_name": "Shree Motors & Winding",
+    "supplier_gstin": "27AAKFS5678G1Z2",
+    "buyer_gstin": "27AAACV9876K1Z3",
+    "invoice_number": "SHR/26-27/1038",
+    "invoice_date": "2026-10-03",
+    "line_items": [
+      {
+        "description": "Impeller VP-100",
+        "hsn_code": "8413",
+        "quantity": 5.0,
+        "unit_price": 1450.0,
+        "taxable_value": 7250.0,
+        "gst_rate": 18.0
+      },
+      {
+        "description": "Pump casing VS-200",
+        "hsn_code": "8413",
+        "quantity": 8.0,
+        "unit_price": 5200.0,
+        "taxable_value": 41600.0,
+        "gst_rate": 18.0
+      }
+    ],
+    "cgst": 4396.5,
+    "sgst": 4396.5,
+    "igst": 0.0,
+    "total_amount": 57643.0,
+    "bank_account": "50200055667788",
     "broken": null
   },
-  "inv_037.pdf": {
+  "inv_039.pdf": {
     "supplier_name": "Shree Motors & Winding",
-    "supplier_gstin": "27AAKFS5678G1Z",
+    "supplier_gstin": "27AAKFS5678G1Z2",
     "buyer_gstin": "27AAACV9876K1Z3",
-    "invoice_number": "SHR/26-27/1037",
+    "invoice_number": "SHR/26-27/1039",
+    "invoice_date": "2026-10-03",
+    "line_items": [
+      {
+        "description": "Motor winding wire 1kg",
+        "hsn_code": "8544",
+        "quantity": 8.0,
+        "unit_price": 980.0,
+        "taxable_value": 7840.0,
+        "gst_rate": 18.0
+      }
+    ],
+    "cgst": 705.6,
+    "sgst": 705.6,
+    "igst": 0.0,
+    "total_amount": 9251.2,
+    "bank_account": "50200055667788",
+    "broken": null
+  },
+  "inv_040.pdf": {
+    "supplier_name": "Kaveri Seals and Gaskets",
+    "supplier_gstin": "29AAGCK4321H1Z9",
+    "buyer_gstin": "27AAACV9876K1Z3",
+    "invoice_number": "KAV/26-27/1040",
     "invoice_date": "2026-10-03",
     "line_items": [
       {
@@ -1179,19 +1213,59 @@
         "unit_price": 980.0,
         "taxable_value": 3920.0,
         "gst_rate": 18.0
+      },
+      {
+        "description": "Impeller VP-100",
+        "hsn_code": "8413",
+        "quantity": 2.0,
+        "unit_price": 1450.0,
+        "taxable_value": 2900.0,
+        "gst_rate": 18.0
       }
     ],
-    "cgst": 352.8,
-    "sgst": 352.8,
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 1227.6,
+    "total_amount": 8047.6,
+    "bank_account": "50200099001122",
+    "broken": null
+  },
+  "inv_041.pdf": {
+    "supplier_name": "Deccan Castings Pvt Ltd",
+    "supplier_gstin": "27AABCD1234E1Z",
+    "buyer_gstin": "27AAACV9876K1Z3",
+    "invoice_number": "DEC/26-27/1041",
+    "invoice_date": "2026-10-03",
+    "line_items": [
+      {
+        "description": "Mechanical seal 25mm",
+        "hsn_code": "8484",
+        "quantity": 4.0,
+        "unit_price": 620.0,
+        "taxable_value": 2480.0,
+        "gst_rate": 18.0
+      },
+      {
+        "description": "Pump casing VS-200",
+        "hsn_code": "8413",
+        "quantity": 8.0,
+        "unit_price": 5200.0,
+        "taxable_value": 41600.0,
+        "gst_rate": 18.0
+      }
+    ],
+    "cgst": 3967.2,
+    "sgst": 3967.2,
     "igst": 0.0,
-    "total_amount": 4625.6,
+    "total_amount": 52014.4,
+    "bank_account": "50200011223344",
     "broken": "gstin"
   },
-  "inv_038.pdf": {
-    "supplier_name": "Shree Motors & Winding",
-    "supplier_gstin": "27AAKFS5678G1Z2",
+  "inv_042.pdf": {
+    "supplier_name": "Kaveri Seals and Gaskets",
+    "supplier_gstin": "29AAGCK4321H1Z9",
     "buyer_gstin": "27AAACV9876K1Z3",
-    "invoice_number": "SHR/26-27/1038",
+    "invoice_number": "KAV/26-27/1042",
     "invoice_date": "2026-10-03",
     "line_items": [
       {
@@ -1219,17 +1293,18 @@
         "gst_rate": 18.0
       }
     ],
-    "cgst": 990.0,
-    "sgst": 990.0,
-    "igst": 0.0,
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 1980.0,
     "total_amount": 12980.0,
+    "bank_account": "50200099001122",
     "broken": null
   },
-  "inv_039.pdf": {
+  "inv_043.pdf": {
     "supplier_name": "Kaveri Seals and Gaskets",
     "supplier_gstin": "29AAGCK4321H1Z9",
     "buyer_gstin": "27AAACV9876K1Z3",
-    "invoice_number": "KAV/26-27/1039",
+    "invoice_number": "KAV/26-27/1043",
     "invoice_date": "2026-10-03",
     "line_items": [
       {
@@ -1245,13 +1320,14 @@
     "sgst": 0.0,
     "igst": 2808.0,
     "total_amount": 18408.0,
+    "bank_account": "50200099001122",
     "broken": null
   },
-  "inv_040.pdf": {
+  "inv_044.pdf": {
     "supplier_name": "Shree Motors & Winding",
     "supplier_gstin": "27AAKFS5678G1Z2",
     "buyer_gstin": "27AAACV9876K1Z3",
-    "invoice_number": "SHR/26-27/1040",
+    "invoice_number": "SHR/26-27/1044",
     "invoice_date": "2026-10-03",
     "line_items": [
       {
@@ -1283,13 +1359,14 @@
     "sgst": 1730.7,
     "igst": 0.0,
     "total_amount": 22691.4,
+    "bank_account": "50200055667788",
     "broken": null
   },
-  "inv_041.pdf": {
+  "inv_045.pdf": {
     "supplier_name": "Kaveri Seals and Gaskets",
     "supplier_gstin": "29AAGCK4321H1Z9",
     "buyer_gstin": "27AAACV9876K1Z3",
-    "invoice_number": "KAV/26-27/1041",
+    "invoice_number": "KAV/26-27/1045",
     "invoice_date": "2026-10-03",
     "line_items": [
       {
@@ -1297,7 +1374,7 @@
         "hsn_code": "8484",
         "quantity": 3.0,
         "unit_price": 620.0,
-        "taxable_value": 1960.0,
+        "taxable_value": 1860.0,
         "gst_rate": 18.0
       }
     ],
@@ -1305,13 +1382,14 @@
     "sgst": 0.0,
     "igst": 334.8,
     "total_amount": 2194.8,
-    "broken": "line_math"
+    "bank_account": "50200099001122",
+    "broken": null
   },
-  "inv_042.pdf": {
+  "inv_046.pdf": {
     "supplier_name": "Deccan Castings Pvt Ltd",
     "supplier_gstin": "27AABCD1234E1Z5",
     "buyer_gstin": "27AAACV9876K1Z3",
-    "invoice_number": "DEC/26-27/1042",
+    "invoice_number": "DEC/26-27/1046",
     "invoice_date": "2026-10-03",
     "line_items": [
       {
@@ -1327,13 +1405,14 @@
     "sgst": 1404.0,
     "igst": 0.0,
     "total_amount": 18408.0,
+    "bank_account": "50200011223344",
     "broken": null
   },
-  "inv_043.pdf": {
+  "inv_047.pdf": {
     "supplier_name": "Kaveri Seals and Gaskets",
     "supplier_gstin": "29AAGCK4321H1Z9",
     "buyer_gstin": "27AAACV9876K1Z3",
-    "invoice_number": "KAV/26-27/1043",
+    "invoice_number": "KAV/26-27/1047",
     "invoice_date": "2026-10-03",
     "line_items": [
       {
@@ -1365,13 +1444,14 @@
     "sgst": 0.0,
     "igst": 5400.0,
     "total_amount": 35400.0,
+    "bank_account": "50200099001122",
     "broken": null
   },
-  "inv_044.pdf": {
+  "inv_048.pdf": {
     "supplier_name": "Deccan Castings Pvt Ltd",
     "supplier_gstin": "27AABCD1234E1Z5",
     "buyer_gstin": "27AAACV9876K1Z3",
-    "invoice_number": "DEC/26-27/1044",
+    "invoice_number": "DEC/26-27/1048",
     "invoice_date": "2026-10-03",
     "line_items": [
       {
@@ -1387,13 +1467,14 @@
     "sgst": 261.0,
     "igst": 0.0,
     "total_amount": 3422.0,
+    "bank_account": "50200011223344",
     "broken": null
   },
-  "inv_045.pdf": {
+  "inv_049.pdf": {
     "supplier_name": "Kaveri Seals and Gaskets",
     "supplier_gstin": "29AAGCK4321H1Z9",
     "buyer_gstin": "27AAACV9876K1Z3",
-    "invoice_number": "KAV/26-27/1045",
+    "invoice_number": "KAV/26-27/1049",
     "invoice_date": "2026-10-03",
     "line_items": [
       {
@@ -1425,13 +1506,14 @@
     "sgst": 0.0,
     "igst": 2687.4,
     "total_amount": 17617.4,
+    "bank_account": "50200099001122",
     "broken": null
   },
-  "inv_046.pdf": {
+  "inv_050.pdf": {
     "supplier_name": "Deccan Castings Pvt Ltd",
     "supplier_gstin": "27AABCD1234E1Z5",
     "buyer_gstin": "27AAACV9876K1Z3",
-    "invoice_number": "DEC/26-27/1046",
+    "invoice_number": "DEC/26-27/1050",
     "invoice_date": "2026-10-03",
     "line_items": [
       {
@@ -1455,13 +1537,14 @@
     "sgst": 775.8,
     "igst": 0.0,
     "total_amount": 10171.6,
+    "bank_account": "50200011223344",
     "broken": null
   },
-  "inv_047.pdf": {
+  "inv_051.pdf": {
     "supplier_name": "Kaveri Seals and Gaskets",
     "supplier_gstin": "29AAGCK4321H1Z9",
     "buyer_gstin": "27AAACV9876K1Z3",
-    "invoice_number": "KAV/26-27/1047",
+    "invoice_number": "KAV/26-27/1051",
     "invoice_date": "2026-10-03",
     "line_items": [
       {
@@ -1485,13 +1568,14 @@
     "sgst": 0.0,
     "igst": 2757.6,
     "total_amount": 18077.6,
+    "bank_account": "50200099001122",
     "broken": null
   },
-  "inv_048.pdf": {
+  "inv_052.pdf": {
     "supplier_name": "Kaveri Seals and Gaskets",
     "supplier_gstin": "29AAGCK4321H1Z9",
     "buyer_gstin": "27AAACV9876K1Z3",
-    "invoice_number": "KAV/26-27/1048",
+    "invoice_number": "KAV/26-27/1052",
     "invoice_date": "2026-10-03",
     "line_items": [
       {
@@ -1523,87 +1607,114 @@
     "sgst": 0.0,
     "igst": 11302.2,
     "total_amount": 74092.2,
-    "broken": null
+    "bank_account": "91873192782745",
+    "broken": "bank"
   },
-  "inv_049.pdf": {
-    "supplier_name": "Kaveri Seals and Gaskets",
-    "supplier_gstin": "29AAGCK4321H1Z9",
+  "inv_053.pdf": {
+    "supplier_name": "Shree Motors & Winding",
+    "supplier_gstin": "27AAKFS5678G1Z2",
     "buyer_gstin": "27AAACV9876K1Z3",
-    "invoice_number": "KAV/26-27/1049",
-    "invoice_date": "2026-10-03",
-    "line_items": [
-      {
-        "description": "Pump casing VS-200",
-        "hsn_code": "8413",
-        "quantity": 3.0,
-        "unit_price": 5200.0,
-        "taxable_value": 15600.0,
-        "gst_rate": 18.0
-      }
-    ],
-    "cgst": 0.0,
-    "sgst": 0.0,
-    "igst": 2808.0,
-    "total_amount": 18408.0,
-    "broken": null
-  },
-  "inv_050.pdf": {
-    "supplier_name": "Kaveri Seals and Gaskets",
-    "supplier_gstin": "29AAGCK4321H1Z9",
-    "buyer_gstin": "27AAACV9876K1Z3",
-    "invoice_number": "KAV/26-27/1050",
-    "invoice_date": "2026-10-03",
-    "line_items": [
-      {
-        "description": "Mechanical seal 25mm",
-        "hsn_code": "8484",
-        "quantity": 3.0,
-        "unit_price": 620.0,
-        "taxable_value": 1860.0,
-        "gst_rate": 18.0
-      }
-    ],
-    "cgst": 0.0,
-    "sgst": 0.0,
-    "igst": 334.8,
-    "total_amount": 2194.8,
-    "broken": null
-  },
-  "inv_051.pdf": {
-    "supplier_name": "Deccan Castings Pvt Ltd",
-    "supplier_gstin": "27AABCD1234E1Z5",
-    "buyer_gstin": "27AAACV9876K1Z3",
-    "invoice_number": "DEC/26-27/1051",
+    "invoice_number": "SHR/26-27/1053",
     "invoice_date": "2026-10-03",
     "line_items": [
       {
         "description": "Impeller VP-100",
         "hsn_code": "8413",
-        "quantity": 1.0,
+        "quantity": 3.0,
         "unit_price": 1450.0,
-        "taxable_value": 1450.0,
+        "taxable_value": 4350.0,
+        "gst_rate": 18.0
+      }
+    ],
+    "cgst": 391.5,
+    "sgst": 391.5,
+    "igst": 0.0,
+    "total_amount": 5133.0,
+    "bank_account": "50200055667788",
+    "broken": null
+  },
+  "inv_054.pdf": {
+    "supplier_name": "Deccan Castings Pvt Ltd",
+    "supplier_gstin": "27AABCD1234E1Z5",
+    "buyer_gstin": "27AAACV9876K1Z3",
+    "invoice_number": "DEC/26-27/1054",
+    "invoice_date": "2026-10-03",
+    "line_items": [
+      {
+        "description": "Pump casing VS-200",
+        "hsn_code": "8413",
+        "quantity": 10.0,
+        "unit_price": 5200.0,
+        "taxable_value": 52000.0,
+        "gst_rate": 18.0
+      }
+    ],
+    "cgst": 4680.0,
+    "sgst": 4680.0,
+    "igst": 0.0,
+    "total_amount": 61360.0,
+    "bank_account": "50200011223344",
+    "broken": null
+  },
+  "inv_055.pdf": {
+    "supplier_name": "Kaveri Seals and Gaskets",
+    "supplier_gstin": "29AAGCK4321H1Z9",
+    "buyer_gstin": "27AAACV9876K1Z3",
+    "invoice_number": "KAV/26-27/1012",
+    "invoice_date": "2026-10-03",
+    "line_items": [
+      {
+        "description": "Pump casing VS-200",
+        "hsn_code": "8413",
+        "quantity": 8.0,
+        "unit_price": 5200.0,
+        "taxable_value": 41600.0,
         "gst_rate": 18.0
       },
       {
         "description": "Motor winding wire 1kg",
         "hsn_code": "8544",
-        "quantity": 6.0,
+        "quantity": 2.0,
         "unit_price": 980.0,
-        "taxable_value": 5880.0,
+        "taxable_value": 1960.0,
         "gst_rate": 18.0
       }
     ],
-    "cgst": 659.7,
-    "sgst": 659.7,
-    "igst": 0.0,
-    "total_amount": 8649.4,
-    "broken": null
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 7840.8,
+    "total_amount": 51400.8,
+    "bank_account": "50200099001122",
+    "broken": "copy"
   },
-  "inv_052.pdf": {
+  "inv_056.pdf": {
     "supplier_name": "Kaveri Seals and Gaskets",
     "supplier_gstin": "29AAGCK4321H1Z9",
     "buyer_gstin": "27AAACV9876K1Z3",
-    "invoice_number": "KAV/26-27/1052",
+    "invoice_number": "KAV/26-27/1056",
+    "invoice_date": "2026-10-03",
+    "line_items": [
+      {
+        "description": "Motor winding wire 1kg",
+        "hsn_code": "8544",
+        "quantity": 9.0,
+        "unit_price": 980.0,
+        "taxable_value": 8820.0,
+        "gst_rate": 18.0
+      }
+    ],
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 1587.6,
+    "total_amount": 10407.6,
+    "bank_account": "50200099001122",
+    "broken": null
+  },
+  "inv_057.pdf": {
+    "supplier_name": "Kaveri Seals and Gaskets",
+    "supplier_gstin": "29AAGCK4321H1Z9",
+    "buyer_gstin": "27AAACV9876K1Z3",
+    "invoice_number": "KAV/26-27/1057",
     "invoice_date": "2026-10-03",
     "line_items": [
       {
@@ -1634,14 +1745,15 @@
     "cgst": 0.0,
     "sgst": 0.0,
     "igst": 5670.0,
-    "total_amount": 37670.0,
-    "broken": "total"
+    "total_amount": 37170.0,
+    "bank_account": "50200099001122",
+    "broken": null
   },
-  "inv_053.pdf": {
+  "inv_058.jpg": {
     "supplier_name": "Deccan Castings Pvt Ltd",
     "supplier_gstin": "27AABCD1234E1Z5",
     "buyer_gstin": "27AAACV9876K1Z3",
-    "invoice_number": "DEC/26-27/1053",
+    "invoice_number": "DEC/26-27/1058",
     "invoice_date": "2026-10-03",
     "line_items": [
       {
@@ -1657,45 +1769,16 @@
     "sgst": 4212.0,
     "igst": 0.0,
     "total_amount": 55224.0,
+    "bank_account": "50200011223344",
     "broken": null
   },
-  "inv_054.pdf": {
+  "inv_059.jpg": {
     "supplier_name": "Deccan Castings Pvt Ltd",
     "supplier_gstin": "27AABCD1234E1Z5",
     "buyer_gstin": "27AAACV9876K1Z3",
-    "invoice_number": "DEC/26-27/1054",
+    "invoice_number": "DEC/26-27/1059",
     "invoice_date": "2026-10-03",
     "line_items": [
-      {
-        "description": "Pump casing VS-200",
-        "hsn_code": "8413",
-        "quantity": 6.0,
-        "unit_price": 5200.0,
-        "taxable_value": 31200.0,
-        "gst_rate": 18.0
-      }
-    ],
-    "cgst": 2808.0,
-    "sgst": 2808.0,
-    "igst": 0.0,
-    "total_amount": 36816.0,
-    "broken": null
-  },
-  "inv_055.jpg": {
-    "supplier_name": "Kaveri Seals and Gaskets",
-    "supplier_gstin": "29AAGCK4321H1Z",
-    "buyer_gstin": "27AAACV9876K1Z3",
-    "invoice_number": "KAV/26-27/1055",
-    "invoice_date": "2026-10-03",
-    "line_items": [
-      {
-        "description": "Mechanical seal 25mm",
-        "hsn_code": "8484",
-        "quantity": 8.0,
-        "unit_price": 620.0,
-        "taxable_value": 4960.0,
-        "gst_rate": 18.0
-      },
       {
         "description": "Motor winding wire 1kg",
         "hsn_code": "8544",
@@ -1707,128 +1790,17 @@
       {
         "description": "Pump casing VS-200",
         "hsn_code": "8413",
-        "quantity": 9.0,
+        "quantity": 10.0,
         "unit_price": 5200.0,
-        "taxable_value": 46800.0,
+        "taxable_value": 52000.0,
         "gst_rate": 18.0
       }
     ],
-    "cgst": 0.0,
-    "sgst": 0.0,
-    "igst": 10904.4,
-    "total_amount": 71484.4,
-    "broken": "gstin"
-  },
-  "inv_056.pdf": {
-    "supplier_name": "Kaveri Seals and Gaskets",
-    "supplier_gstin": "29AAGCK4321H1Z9",
-    "buyer_gstin": "27AAACV9876K1Z3",
-    "invoice_number": "KAV/26-27/1056",
-    "invoice_date": "2026-10-03",
-    "line_items": [
-      {
-        "description": "Motor winding wire 1kg",
-        "hsn_code": "8544",
-        "quantity": 9.0,
-        "unit_price": 980.0,
-        "taxable_value": 8820.0,
-        "gst_rate": 18.0
-      }
-    ],
-    "cgst": 0.0,
-    "sgst": 0.0,
-    "igst": 1587.6,
-    "total_amount": 10407.6,
-    "broken": null
-  },
-  "inv_057.pdf": {
-    "supplier_name": "Deccan Castings Pvt Ltd",
-    "supplier_gstin": "27AABCD1234E1Z5",
-    "buyer_gstin": "27AAACV9876K1Z3",
-    "invoice_number": "DEC/26-27/1057",
-    "invoice_date": "2026-10-03",
-    "line_items": [
-      {
-        "description": "Mechanical seal 25mm",
-        "hsn_code": "8484",
-        "quantity": 2.0,
-        "unit_price": 620.0,
-        "taxable_value": 1240.0,
-        "gst_rate": 18.0
-      },
-      {
-        "description": "Pump casing VS-200",
-        "hsn_code": "8413",
-        "quantity": 7.0,
-        "unit_price": 5200.0,
-        "taxable_value": 36400.0,
-        "gst_rate": 18.0
-      }
-    ],
-    "cgst": 3387.6,
-    "sgst": 3387.6,
+    "cgst": 5473.8,
+    "sgst": 5473.8,
     "igst": 0.0,
-    "total_amount": 44415.2,
-    "broken": null
-  },
-  "inv_058.jpg": {
-    "supplier_name": "Shree Motors & Winding",
-    "supplier_gstin": "27AAKFS5678G1Z2",
-    "buyer_gstin": "27AAACV9876K1Z3",
-    "invoice_number": "SHR/26-27/1058",
-    "invoice_date": "2026-10-03",
-    "line_items": [
-      {
-        "description": "Impeller VP-100",
-        "hsn_code": "8413",
-        "quantity": 4.0,
-        "unit_price": 1450.0,
-        "taxable_value": 5800.0,
-        "gst_rate": 18.0
-      },
-      {
-        "description": "Motor winding wire 1kg",
-        "hsn_code": "8544",
-        "quantity": 7.0,
-        "unit_price": 980.0,
-        "taxable_value": 6860.0,
-        "gst_rate": 18.0
-      }
-    ],
-    "cgst": 1139.4,
-    "sgst": 1139.4,
-    "igst": 0.0,
-    "total_amount": 14938.8,
-    "broken": null
-  },
-  "inv_059.pdf": {
-    "supplier_name": "Kaveri Seals and Gaskets",
-    "supplier_gstin": "29AAGCK4321H1Z9",
-    "buyer_gstin": "27AAACV9876K1Z3",
-    "invoice_number": "KAV/26-27/1059",
-    "invoice_date": "2026-10-03",
-    "line_items": [
-      {
-        "description": "Impeller VP-100",
-        "hsn_code": "8413",
-        "quantity": 6.0,
-        "unit_price": 1450.0,
-        "taxable_value": 8700.0,
-        "gst_rate": 18.0
-      },
-      {
-        "description": "Pump casing VS-200",
-        "hsn_code": "8413",
-        "quantity": 3.0,
-        "unit_price": 5200.0,
-        "taxable_value": 15600.0,
-        "gst_rate": 18.0
-      }
-    ],
-    "cgst": 0.0,
-    "sgst": 0.0,
-    "igst": 4374.0,
-    "total_amount": 28674.0,
+    "total_amount": 71767.6,
+    "bank_account": "50200011223344",
     "broken": null
   }
 }

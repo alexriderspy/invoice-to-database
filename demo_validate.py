@@ -3,22 +3,20 @@
 # No model is involved here: this shows what validate() says when it is given an invoice's real contents.
 import json
 from pathlib import Path
-from sqlalchemy import select
-from pipeline.db import engine, suppliers
+from pipeline.db import supplier_accounts
 from pipeline.schema import Invoice
 from pipeline.validate import validate
 
 labels = json.loads(Path("data/labels.json").read_text())
-with engine.connect() as conn:
-    known = {r.gstin for r in conn.execute(select(suppliers))}
+accounts = supplier_accounts()
 
 def pick(kind):
     return next(n for n, l in sorted(labels.items()) if l["broken"] == kind and n.endswith(".pdf"))
 
-for name in [pick(None), pick("line_math"), pick("total"), pick("gstin")]:
+for name in [pick(None), pick("line_math"), pick("total"), pick("gstin"), pick("bank")]:
     label = labels[name]
     inv = Invoice(**{k: v for k, v in label.items() if k != "broken"})
-    problems = validate(inv, known, seen=set())
+    problems = validate(inv, accounts, seen=set())
     print(f"{name}  ({'clean' if not label['broken'] else 'broken: ' + label['broken']})")
     if not problems:
         print("  no problems")

@@ -1,0 +1,62 @@
+sreemanti@MacBook-Pro invoice-pipeline % python -u -m pipeline.run data/invoices
+inv_000.pdf  saved   (9.9 s)
+inv_001.pdf  saved   (12.41 s)
+inv_002.pdf  review  (12.57 s)  Line 1: 9.0 x 5200.0 is not 46900.0
+inv_003.jpg  review  (12.5 s)  Total 24926.0 doesn't match lines plus tax (24426.00)
+inv_004.jpg  review  (9.89 s)  Supplier GSTIN '27AAKFS5678G1Z' is missing or not a valid format
+inv_005.jpg  saved   (12.78 s)
+inv_006.pdf  review  (16.29 s)  Bank account 91877762098351 isn't the one we have for this supplier
+inv_007.pdf  saved   (12.51 s)
+inv_008.pdf  saved   (9.55 s)
+inv_009.pdf  review  (12.51 s)  Invoice KAV/26-27/1007 from this supplier is already in the books
+inv_010.pdf  saved   (12.31 s)
+inv_011.pdf  saved   (9.42 s)
+inv_012.pdf  saved   (12.81 s)
+inv_013.pdf  review  (12.38 s)  Line 1: 2.0 x 5200.0 is not 10500.0
+inv_014.pdf  saved   (14.92 s)
+inv_015.jpg  saved   (12.6 s)
+inv_016.pdf  saved   (12.16 s)
+inv_017.pdf  saved   (12.58 s)
+inv_018.pdf  saved   (12.2 s)
+inv_019.pdf  saved   (12.14 s)
+inv_020.pdf  review  (9.53 s)  Total 2694.8 doesn't match lines plus tax (2194.80)
+inv_021.pdf  saved   (15.21 s)
+inv_022.pdf  saved   (9.86 s)
+inv_023.pdf  review  (12.36 s)  Supplier GSTIN '29AAGCK4321H1Z' is missing or not a valid format
+inv_024.pdf  saved   (15.12 s)
+inv_025.pdf  review  (12.93 s)  Bank account 91875229115149 isn't the one we have for this supplier
+inv_026.jpg  saved   (10.02 s)
+inv_027.jpg  saved   (10.06 s)
+inv_028.pdf  saved   (15.62 s)
+inv_029.pdf  saved   (13.1 s)
+inv_030.pdf  saved   (11.04 s)
+inv_031.pdf  saved   (13.62 s)
+inv_032.pdf  review  (12.16 s)  Invoice DEC/26-27/1016 from this supplier is already in the books
+inv_033.pdf  saved   (13.48 s)
+inv_034.pdf  review  (11.0 s)  Line 1: 3.0 x 980.0 is not 3040.0
+inv_035.jpg  saved   (18.34 s)
+inv_036.jpg  saved   (15.33 s)
+inv_037.pdf  review  (20.63 s)  Total 65494.4 doesn't match lines plus tax (64994.40)
+inv_038.pdf  saved   (16.76 s)
+inv_039.pdf  saved   (12.58 s)
+inv_040.pdf  saved   (15.63 s)
+inv_041.pdf  review  (16.31 s)  Supplier GSTIN '27AABCD1234E1Z' is missing or not a valid format
+inv_042.pdf  saved   (18.57 s)
+inv_043.pdf  saved   (13.34 s)
+inv_044.pdf  saved   (19.08 s)
+inv_045.pdf  saved   (11.55 s)
+inv_046.pdf  saved   (12.33 s)
+inv_047.pdf  saved   (19.12 s)
+inv_048.pdf  saved   (13.12 s)
+inv_049.pdf  saved   (18.85 s)
+inv_050.pdf  saved   (15.94 s)
+inv_051.pdf  saved   (15.9 s)
+inv_052.pdf  review  (19.34 s)  Bank account 91873192782745 isn't the one we have for this supplier
+inv_053.pdf  saved   (11.99 s)
+inv_054.pdf  saved   (11.78 s)
+inv_055.pdf  review  (12.81 s)  Invoice KAV/26-27/1012 from this supplier is already in the books
+inv_056.pdf  saved   (11.41 s)
+inv_057.pdf  saved   (24.0 s)
+inv_058.jpg  saved   (21.66 s)
+inv_059.jpg  saved   (26.46 s)
+Saved straight away: 45   Sent to review: 15

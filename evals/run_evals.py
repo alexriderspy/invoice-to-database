@@ -1,5 +1,6 @@
 # evals/run_evals.py (the scoring part)
-FIELDS = ["supplier_name", "supplier_gstin", "invoice_number", "invoice_date", "cgst", "sgst", "igst", "total_amount"]
+FIELDS = ["supplier_name", "supplier_gstin", "invoice_number", "invoice_date", "cgst", "sgst", "igst", "total_amount",
+          "bank_account"]
 
 def score(predicted: dict, expected: dict) -> tuple[int, int]:
     right = sum(1 for f in FIELDS if str(predicted.get(f)).strip() == str(expected.get(f)).strip())
@@ -18,17 +19,15 @@ def score(predicted: dict, expected: dict) -> tuple[int, int]:
 # ---------------------------------------------------------------------------
 import json
 from pathlib import Path
-from sqlalchemy import select
 from pipeline import config
-from pipeline.db import engine, suppliers
+from pipeline.db import supplier_accounts
 from pipeline.extract import extract
 from pipeline.validate import validate, needs_review
 
 
 def main(folder=Path("data/invoices"), labels_file=Path("data/labels.json")):
     labels = json.loads(labels_file.read_text())
-    with engine.connect() as conn:
-        known = {r.gstin for r in conn.execute(select(suppliers))}
+    accounts = supplier_accounts()
     seen = set()
     right = total = straight_through = 0
     input_tokens = output_tokens = seconds = 0
@@ -39,12 +38,12 @@ def main(folder=Path("data/invoices"), labels_file=Path("data/labels.json")):
         input_tokens += usage["input_tokens"]
         output_tokens += usage["output_tokens"]
         seconds += usage["seconds"]          # measured on the first call, kept in the cache
-        problems = validate(inv, known, seen) if inv else ["The model couldn't extract this file"]
+        problems = validate(inv, accounts, seen) if inv else ["The model couldn't extract this file"]
         review = needs_review(inv, problems)
         r, t = score(inv.model_dump() if inv else {}, expected)
         right, total = right + r, total + t
-        if not review:
-            straight_through += 1
+        straight_through += not review
+        if inv:
             seen.add((inv.supplier_gstin, inv.invoice_number))
         if expected["broken"]:
             (broken_caught if review else broken_missed).append(name)

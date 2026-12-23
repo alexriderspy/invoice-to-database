@@ -1,5 +1,5 @@
 # pipeline/schema.py
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, Field, field_validator
 
 class LineItem(BaseModel):
     description: str
@@ -20,5 +20,12 @@ class Invoice(BaseModel):
     sgst: float = 0.0
     igst: float = 0.0
     total_amount: float = Field(description="Grand total payable, as printed")
+    bank_account: str | None = Field(None, description="Supplier's bank account number, digits only")
     uncertain_fields: list[str] = Field(default_factory=list,
         description="Names of fields you guessed or could not read clearly")
+
+    @field_validator("bank_account")
+    @classmethod
+    def digits_only(cls, value: str | None) -> str | None:
+        # "A/c No: 5020 0011 2233 44" becomes "50200011223344"
+        return "".join(ch for ch in value or "" if ch.isdigit()) or None

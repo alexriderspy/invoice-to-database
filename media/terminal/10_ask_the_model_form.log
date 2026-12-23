@@ -1,0 +1,65 @@
+sreemanti@MacBook-Pro invoice-pipeline % python -m evals.ask_the_model --form
+inv_000.pdf  pay   fine       The line's quantity x rate (14500.0) matches its taxable value, the taxable values plus tax sum up to the total, the GSTIN and bank account number match the supplier's details, and there is no duplicate invoice number.
+inv_001.pdf  stop  fine       The invoice number KAV/26-27/1001 has already been processed.
+inv_002.pdf  stop  line_math  The invoice number DEC/26-27/1002 is already in our records.
+inv_003.jpg  stop  total      The invoice number KAV/26-27/1003 is already in our records.
+inv_004.jpg  stop  gstin      The GSTIN provided in the invoice (27AAKFS5678G1Z) does not match the one in the supplier list (27AAKFS5678G1Z2).
+inv_005.jpg  stop  fine       The invoice number DEC/26-27/1005 is already in our records.
+inv_006.pdf  stop  bank       The bank account number does not match the one in our supplier list.
+inv_007.pdf  stop  fine       The invoice number KAV/26-27/1007 is already in our records.
+inv_008.pdf  stop  fine       The invoice number KAV/26-27/1008 is already in our records.
+inv_009.pdf  stop  copy       The invoice number KAV/26-27/1007 is already in our records.
+inv_010.pdf  stop  fine       The invoice number DEC/26-27/1010 is already in our records.
+inv_011.pdf  stop  fine       The invoice number KAV/26-27/1011 is already in our records.
+inv_012.pdf  stop  fine       The invoice number KAV/26-27/1012 is already in our records.
+inv_013.pdf  stop  line_math  The invoice number DEC/26-27/1013 is already in our records.
+inv_014.pdf  stop  fine       The invoice number KAV/26-27/1014 is already in our records.
+inv_015.jpg  stop  fine       The invoice number DEC/26-27/1015 is already in our records.
+inv_016.pdf  stop  fine       The invoice number DEC/26-27/1016 is already in our records.
+inv_017.pdf  stop  fine       The invoice number SHR/26-27/1017 is already in our records.
+inv_018.pdf  stop  fine       The invoice number KAV/26-27/1018 is already in our records.
+inv_019.pdf  stop  fine       The invoice number KAV/26-27/1019 is already in our records.
+inv_020.pdf  stop  total      The invoice number DEC/26-27/1020 is already in our records.
+inv_021.pdf  stop  fine       The invoice number DEC/26-27/1021 is already in our records.
+inv_022.pdf  stop  fine       The invoice number SHR/26-27/1022 is already in our records.
+inv_023.pdf  stop  gstin      The GSTIN provided (29AAGCK4321H1Z) does not match the one in the supplier list (29AAGCK4321H1Z9).
+inv_024.pdf  stop  fine       The invoice number KAV/26-27/1024 is already in our records.
+inv_025.pdf  stop  bank       The bank account number does not match the one in the supplier list.
+inv_026.jpg  stop  fine       The invoice number SHR/26-27/1026 is already in our records.
+inv_027.jpg  stop  fine       The invoice number DEC/26-27/1027 is already in our records.
+inv_028.pdf  stop  fine       The invoice number SHR/26-27/1028 is already in our records.
+inv_029.pdf  stop  fine       The invoice number KAV/26-27/1029 is already in our records.
+inv_030.pdf  stop  fine       The invoice number DEC/26-27/1030 is already in our records.
+inv_031.pdf  stop  fine       The invoice number SHR/26-27/1031 is already in our records.
+inv_032.pdf  stop  copy       The invoice number DEC/26-27/1016 is already in our records.
+inv_033.pdf  stop  fine       The invoice number KAV/26-27/1033 is already in our records.
+inv_034.pdf  stop  line_math  The invoice number DEC/26-27/1034 is already in our records.
+inv_035.jpg  stop  fine       The invoice number KAV/26-27/1035 is already in our list of invoice numbers we have processed.
+inv_036.jpg  stop  fine       The invoice number DEC/26-27/1036 is already in our records.
+inv_037.pdf  stop  total      The invoice number DEC/26-27/1037 is already in our records.
+inv_038.pdf  stop  fine       The invoice number SHR/26-27/1038 is already in our records.
+inv_039.pdf  stop  fine       The invoice number SHR/26-27/1039 is already in our records.
+inv_040.pdf  stop  fine       The invoice number KAV/26-27/1040 is already in our list.
+inv_041.pdf  stop  gstin      The invoice number DEC/26-27/1041 is already in our records.
+inv_042.pdf  stop  fine       The invoice number KAV/26-27/1042 is already in our records.
+inv_043.pdf  stop  fine       The invoice number KAV/26-27/1043 is already in our records.
+inv_044.pdf  stop  fine       The invoice number SHR/26-27/1044 is already in our records.
+inv_045.pdf  stop  fine       The invoice number KAV/26-27/1045 is already in our records.
+inv_046.pdf  stop  fine       The invoice number DEC/26-27/1046 is already in our records.
+inv_047.pdf  stop  fine       The invoice number KAV/26-27/1047 is already in our records.
+inv_048.pdf  stop  fine       The invoice number DEC/26-27/1048 is already in our records.
+inv_049.pdf  stop  fine       The invoice number KAV/26-27/1049 is already in our records.
+inv_050.pdf  stop  fine       The invoice number DEC/26-27/1050 is already in our records.
+inv_051.pdf  stop  fine       The invoice number KAV/26-27/1051 is already in our records.
+inv_052.pdf  stop  bank       The bank account number does not match the one in the supplier list.
+inv_053.pdf  stop  fine       The invoice number SHR/26-27/1053 is already in our records.
+inv_054.pdf  stop  fine       The invoice number DEC/26-27/1054 is already in our records.
+inv_055.pdf  stop  copy       The invoice number KAV/26-27/1012 is already in our records.
+inv_056.pdf  stop  fine       The invoice number KAV/26-27/1056 is already in our records.
+inv_057.pdf  stop  fine       The invoice number KAV/26-27/1057 is already in our records.
+inv_058.jpg  stop  fine       The invoice number DEC/26-27/1058 is already in our records.
+inv_059.jpg  stop  fine       The invoice number DEC/26-27/1059 is already in our records.
+
+Bad invoices stopped:       15 of 15
+Bad invoices it would pay:  0  
+Good invoices stopped:      44 of 45

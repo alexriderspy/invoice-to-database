@@ -2,7 +2,9 @@
 import math
 from pathlib import Path
 from statistics import median
+import numpy as np
 import pypdfium2 as pdfium
+from PIL import Image, ImageOps
 from pydantic import ValidationError
 from rapidocr_onnxruntime import RapidOCR
 from pipeline.llm import chat_json
@@ -51,8 +53,12 @@ def to_lines(boxes: list) -> str:
             rows.append({"y": y, "words": [(x, text)]})
     return "\n".join("   ".join(t for _, t in sorted(r["words"])) for r in rows)
 
+def photo_boxes(path: Path) -> list:
+    photo = ImageOps.exif_transpose(Image.open(path)).convert("RGB")   # phones store which way is up separately
+    return ocr(np.array(photo)[:, :, ::-1])[0]                         # the OCR wants blue, green, red
+
 def read_text(path: Path) -> str:
-    boxes = pdf_boxes(path) if path.suffix.lower() == ".pdf" else ocr(str(path))[0]
+    boxes = pdf_boxes(path) if path.suffix.lower() == ".pdf" else photo_boxes(path)
     return to_lines(boxes or [])
 
 def extract(path: Path) -> tuple[Invoice | None, dict]:

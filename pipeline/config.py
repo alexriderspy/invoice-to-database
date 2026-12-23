@@ -14,3 +14,4 @@ PRICE_IN_PER_M = float(os.getenv("PRICE_IN_PER_M", "0"))
 PRICE_OUT_PER_M = float(os.getenv("PRICE_OUT_PER_M", "0"))
 
 CACHE_PATH = os.getenv("CACHE_PATH", "llm_cache.db")
+DATABASE_URL = os.getenv("DATABASE_URL", "sqlite:///invoices.db")
