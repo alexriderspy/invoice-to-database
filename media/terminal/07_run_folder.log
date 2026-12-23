@@ -1,4 +1,4 @@
-sreemanti@MacBook-Pro invoice-pipeline % python -u -m pipeline.run data/invoices
+$ python -u -m pipeline.run data/invoices
 inv_000.pdf  saved   (9.9 s)
 inv_001.pdf  saved   (12.41 s)
 inv_002.pdf  review  (12.57 s)  Line 1: 9.0 x 5200.0 is not 46900.0

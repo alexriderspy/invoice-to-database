@@ -1,4 +1,4 @@
-sreemanti@MacBook-Pro invoice-pipeline % python data/make_invoices.py --count 60 --broken 15 --photos 10
+$ python data/make_invoices.py --count 60 --broken 15 --photos 10
 Wrote 60 invoices to data/invoices/  (50 PDFs, 10 phone photos)
   broken on purpose (line_math): 3  inv_002.pdf, inv_013.pdf, inv_034.pdf
   broken on purpose (total): 3  inv_003.jpg, inv_020.pdf, inv_037.pdf

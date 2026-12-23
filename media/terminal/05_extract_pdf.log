@@ -1,4 +1,4 @@
-sreemanti@MacBook-Pro invoice-pipeline % python demo_extract.py data/invoices/inv_006.pdf
+$ python demo_extract.py data/invoices/inv_006.pdf
 --- text read from inv_006.pdf ---
 Shree Motors & Winding   TAX INVOICE
 Gala 7, Kudalwadi Industrial Estate, Chikhli   Invoice No: SHR/26-27/1006

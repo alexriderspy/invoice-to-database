@@ -1,4 +1,4 @@
-sreemanti@MacBook-Pro invoice-pipeline % python demo_db.py
+$ python demo_db.py
 Saved inv_000.pdf: DEC/26-27/1000, total 17110.0
 Sent inv_002.pdf to review: 2 problems
 Duplicate refused by the database: UNIQUE constraint failed: invoices.supplier_gstin, invoices.invoice_number

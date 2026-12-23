@@ -1,4 +1,4 @@
-sreemanti@MacBook-Pro invoice-pipeline % python -m evals.ask_the_model --form
+$ python -m evals.ask_the_model --form
 inv_000.pdf  pay   fine       The line's quantity x rate (14500.0) matches its taxable value, the taxable values plus tax sum up to the total, the GSTIN and bank account number match the supplier's details, and there is no duplicate invoice number.
 inv_001.pdf  stop  fine       The invoice number KAV/26-27/1001 has already been processed.
 inv_002.pdf  stop  line_math  The invoice number DEC/26-27/1002 is already in our records.

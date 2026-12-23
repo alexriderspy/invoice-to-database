@@ -1,4 +1,4 @@
-sreemanti@MacBook-Pro invoice-pipeline % python -m evals.run_evals
+$ python -m evals.run_evals
 inv_000.pdf  fields 10/10  saved
 inv_001.pdf  fields 11/11  saved
 inv_002.pdf  fields 11/11  review  (broken: line_math)

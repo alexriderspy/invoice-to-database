@@ -1,4 +1,4 @@
-sreemanti@MacBook-Pro invoice-pipeline % python demo_validate.py
+$ python demo_validate.py
 inv_000.pdf  (clean)
   no problems
 

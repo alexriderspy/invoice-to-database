@@ -1,4 +1,4 @@
-sreemanti@MacBook-Pro invoice-pipeline % python -m evals.ask_the_model
+$ python -m evals.ask_the_model
 inv_000.pdf  stop  fine       The taxable values do not match the quantity x rate for line 1.
 inv_001.pdf  stop  fine       The invoice number KAV/26-27/1001 already exists in our records.
 inv_002.pdf  stop  line_math  The taxable values do not match the quantity x rate for line 1.

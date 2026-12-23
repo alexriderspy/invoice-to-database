@@ -1,4 +1,4 @@
-sreemanti@MacBook-Pro invoice-pipeline % python demo_extract.py data/invoices/inv_005.jpg
+$ python demo_extract.py data/invoices/inv_005.jpg
 --- text read from inv_005.jpg ---
 Deccan CastingsPvt Ltd   TAXINVOICE
 Plot14,MIDC Bhosari   InvoiceNo:DEC/26-27/1005

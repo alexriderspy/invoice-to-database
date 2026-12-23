@@ -1,4 +1,4 @@
-sreemanti@MacBook-Pro invoice-pipeline % python -m pipeline.seed
+$ python -m pipeline.seed
 Supplier master: added 3, already there 0
   27AABCD1234E1Z5  Deccan Castings Pvt Ltd    50200011223344
   27AAKFS5678G1Z2  Shree Motors & Winding     50200055667788
